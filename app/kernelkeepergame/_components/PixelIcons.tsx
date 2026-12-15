@@ -130,6 +130,56 @@ export function ChatIcon({ className }: IconProps) {
   );
 }
 
+/** Sala de pruebas de estrés: arena sobre cuadros de transparencia, con pilares */
+export function SandboxIcon({ className }: IconProps) {
+  return (
+    <Pixels
+      className={className}
+      rects={[
+        [1, 1, 14, 14, K],
+        [2, 2, 12, 12, W],
+        [2, 2, 2, 2, G],
+        [6, 2, 2, 2, G],
+        [10, 2, 2, 2, G],
+        [4, 4, 2, 2, G],
+        [8, 4, 2, 2, G],
+        [12, 4, 2, 2, G],
+        [2, 6, 2, 2, G],
+        [10, 6, 2, 2, G],
+        [4, 8, 2, 2, G],
+        [12, 8, 2, 2, G],
+        [2, 10, 2, 2, G],
+        [6, 10, 2, 2, G],
+        [10, 10, 2, 2, G],
+        [4, 12, 2, 2, G],
+        [8, 12, 2, 2, G],
+        [12, 12, 2, 2, G],
+        [6, 6, 4, 4, C],
+        [3, 3, 1, 3, R],
+        [12, 10, 1, 3, R],
+      ]}
+    />
+  );
+}
+
+/** Explorador de archivos (refugio): carpeta */
+export function ExplorerIcon({ className }: IconProps) {
+  return (
+    <Pixels
+      className={className}
+      rects={[
+        [1, 3, 6, 2, K],
+        [1, 4, 14, 10, K],
+        [2, 4, 4, 1, A],
+        [2, 5, 12, 8, Y],
+        [2, 7, 12, 1, A],
+        [3, 9, 4, 1, W],
+        [3, 11, 6, 1, W],
+      ]}
+    />
+  );
+}
+
 /** Hydra Browser: ventanas apiladas y corruptas */
 export function HydraIcon({ className }: IconProps) {
   return (

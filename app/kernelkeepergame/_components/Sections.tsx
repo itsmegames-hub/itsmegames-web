@@ -9,6 +9,7 @@ import {
   Instagram,
   Mail,
   MonitorDot,
+  SwitchCamera,
   Twitch,
   Zap,
 } from 'lucide-react';
@@ -51,8 +52,8 @@ export function Story() {
 
 /* ---------- Cómo se juega ---------- */
 
-const FEATURE_ICONS = [Crosshair, Zap, DoorOpen, MonitorDot];
-const FEATURE_COLORS = ['var(--danger)', 'var(--cyan)', 'var(--rom)', 'var(--ram)'];
+const FEATURE_ICONS = [Crosshair, Zap, DoorOpen, SwitchCamera, MonitorDot];
+const FEATURE_COLORS = ['var(--danger)', 'var(--cyan)', 'var(--rom)', 'var(--amber)', 'var(--ram)'];
 
 export function HowToPlay() {
   const { t } = useLanguage();
@@ -65,7 +66,13 @@ export function HowToPlay() {
         {how.items.map((item, i) => {
           const Icon = FEATURE_ICONS[i] ?? Zap;
           return (
-            <div key={item.title} className="kk-terminal p-4 flex gap-4">
+            <div
+              key={item.title}
+              className={`kk-terminal p-4 flex gap-4 ${
+                // Con una cantidad impar, la última ocupa todo el ancho
+                how.items.length % 2 === 1 && i === how.items.length - 1 ? 'sm:col-span-2' : ''
+              }`}
+            >
               <Icon
                 className="w-8 h-8 shrink-0 mt-0.5"
                 style={{ color: FEATURE_COLORS[i] }}
@@ -184,7 +191,10 @@ export function Credits() {
             </div>
           ))}
         </dl>
-        <p className="mt-6 text-[var(--rom)]">{credits.studio}</p>
+        <p className="mt-6 text-[var(--ink)]">
+          <span className="text-[var(--dim)]">{credits.partnersLabel}:</span> {credits.partners}
+        </p>
+        <p className="mt-2 text-[var(--rom)]">{credits.studio}</p>
       </div>
     </Window>
   );

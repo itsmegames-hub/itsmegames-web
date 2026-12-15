@@ -8,6 +8,7 @@ export interface MilestoneTranslation {
 
 export interface TeamMemberTranslation {
   name: string;
+  fullName: string;
   role: string;
   description: string;
 }
@@ -148,6 +149,8 @@ export interface Translations {
       title: string;
       command: string;
       members: { name: string; role: string }[];
+      partnersLabel: string;
+      partners: string;
       studio: string;
     };
     footer: {

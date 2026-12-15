@@ -1,5 +1,6 @@
 export interface TeamMember {
   name: string;
+  fullName: string;
   role: string;
   emoji: string;
   image: string;
@@ -9,56 +10,60 @@ export interface TeamMember {
 export const teamMembers: TeamMember[] = [
   {
     name: 'Brunito',
-    role: 'Founder & Game Director',
+    fullName: 'Bruno Aresu Barella',
+    role: 'Producción general',
     emoji: '🎮',
     image: '/team/brunito.png',
     description:
-      'El cerebro detrás de todo. Fanático de los videojuegos y de vivir nuevas aventuras.',
+      'Producción general, dirección creativa, game design, economía, personajes y narrativa.',
   },
   {
     name: 'Maxi',
-    role: 'Legal & Community Manager',
-    emoji: '⚖️',
+    fullName: 'Máxima Gentili',
+    role: 'Estrategia comercial',
+    emoji: '📣',
     image: '/team/maxi.png',
-    description: 'Cuida nuestras espaldas legales y mantiene viva la llama de la comunidad.',
+    description: 'Estrategia comercial, marketing y prensa.',
   },
   {
     name: 'Lucas',
-    role: 'Lead Artist',
+    fullName: 'Lucas Segovia',
+    role: 'Dirección de arte',
     emoji: '🖌️',
     image: '/team/lucas.png',
     description:
-      'Fanático de los videojuegos. Dibuja con el corazón; su pasión es jugar y divertirse.',
+      'Dirección de arte, modelado 3D, animación, shading e iluminación y arte promocional.',
   },
   {
     name: 'Nico',
-    role: 'Sound Design',
+    fullName: 'Nicolás Bugedo',
+    role: 'Diseño de sonido',
     emoji: '🎧',
     image: '/team/nico.jpg',
-    description: 'Gordo compu, productor Techno, DJ y Developer. I am IronMan.',
+    description: 'Diseño de sonido, audio diegético y banda sonora original.',
   },
   {
     name: 'Azul',
-    role: 'UX/UI Designer, Web Developer & QA',
+    fullName: 'Azul Talavera',
+    role: 'QA lead',
     emoji: '🎨',
     image: '/team/azul.png',
-    description:
-      'Arquitecta de interfaces. Fusiona los requisitos del sistema con un diseño visual impactante.',
+    description: 'QA lead, diseño de interfaces (UI/UX diegética) y desarrollo web.',
   },
   {
     name: 'Fran',
-    role: 'Tech Lead',
-    emoji: '💻',
+    fullName: 'Francisco Merlini',
+    role: 'QA y tester',
+    emoji: '🐞',
     image: '/team/fran.jpg',
-    description:
-      'El arquitecto del código. Lidera la tecnología para llevar el rendimiento al siguiente nivel.',
+    description: 'QA y tester.',
   },
   {
     name: 'Valen',
-    role: 'Level Designer & Gameplay Programmer',
-    emoji: '🗺️',
+    fullName: 'Valentino Bongiorno',
+    role: 'Tech lead',
+    emoji: '💻',
     image: '/team/valen.png',
-    description:
-      'Arquitecto de niveles. Diseña los mundos, programa el gameplay y le da forma a los conceptos del juego.',
+    description: 'Tech lead, programación C# (Unity URP), level design y gameplay.',
   },
 ];

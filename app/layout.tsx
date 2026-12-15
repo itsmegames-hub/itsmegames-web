@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.itsmegames.com/'),
   title: 'ItsMeGames | From Players to Creators',
   description:
-    'Join the family. We are creators, gamers and developers. Discover our projects and meet the people behind them.',
+    'ItsMeGames is an indie studio from Córdoba, Argentina. Meet The Kernel Keeper, our twin-stick roguelite in development, and the team building it.',
   alternates: {
     canonical: '/',
   },
@@ -65,12 +65,13 @@ export const metadata: Metadata = {
     siteName: 'ItsMeGames',
     title: 'ItsMeGames | From Players to Creators',
     description:
-      'Join the family. We are creators, gamers and developers. Discover our projects and meet the people behind them.',
+      'ItsMeGames is an indie studio from Córdoba, Argentina. Meet The Kernel Keeper, our twin-stick roguelite in development, and the team building it.',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'ItsMeGames | From Players to Creators',
-    description: 'Join the family. We are creators, gamers and developers.',
+    description:
+      'An indie studio from Córdoba, Argentina. Meet The Kernel Keeper and the team building it.',
   },
   other: {
     'twitter:url': 'https://www.itsmegames.com/',

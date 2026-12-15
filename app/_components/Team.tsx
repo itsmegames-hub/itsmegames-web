@@ -19,6 +19,7 @@ function TeamCard({ member, index }: TeamCardProps) {
   const memberTranslation = t.team.members[member.name];
   const role = memberTranslation?.role || member.role;
   const description = memberTranslation?.description || member.description;
+  const fullName = memberTranslation?.fullName || member.fullName;
 
   return (
     <div
@@ -82,15 +83,15 @@ function TeamCard({ member, index }: TeamCardProps) {
           className="absolute inset-0 backface-hidden rounded-2xl p-[2px] bg-gradient-to-b from-brand-tan to-brand-green/40"
           style={{ backfaceVisibility: 'hidden', transform: 'rotateY(180deg)' }}
         >
-          <div className="bg-white border border-brand-green/10 backdrop-blur-xl p-6 rounded-2xl h-full flex flex-col items-center justify-center text-center relative overflow-hidden shadow-sm">
+          <div className="bg-white border border-brand-green/10 backdrop-blur-xl p-6 lg:px-3 lg:py-4 rounded-2xl h-full flex flex-col items-center justify-center text-center relative overflow-hidden shadow-sm">
             <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-brand-green to-brand-tan"></div>
-            <h3 className="text-xl text-brand-green font-fredoka font-bold mb-3">{member.name}</h3>
-            <p className="text-gray-600 text-sm font-satoshi leading-relaxed">
-              {'"'}
+            <h3 className="text-lg lg:text-base text-brand-green font-fredoka font-bold mb-2 leading-tight">
+              {fullName}
+            </h3>
+            <p className="text-gray-600 text-sm lg:text-xs font-satoshi leading-relaxed lg:leading-snug">
               {description}
-              {'"'}
             </p>
-            <div className="mt-4 text-2xl">{member.emoji}</div>
+            <div className="mt-3 text-2xl lg:text-xl">{member.emoji}</div>
           </div>
         </div>
       </motion.div>
@@ -112,9 +113,7 @@ export default function Team() {
         <h2 className="text-4xl md:text-5xl font-fredoka font-black mb-4 text-brand-dark text-glow uppercase tracking-normal">
           {t.team.title}
         </h2>
-        <p className="text-xl font-satoshi text-gray-600 max-w-2xl mx-auto">
-          {t.team.subtitle}
-        </p>
+        <p className="text-xl font-satoshi text-gray-600 max-w-2xl mx-auto">{t.team.subtitle}</p>
       </motion.div>
 
       {/* Todos en una sola fila en desktop; en pantallas chicas se reparten en columnas */}

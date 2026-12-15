@@ -70,43 +70,47 @@ export const translations: Record<Language, Translations> = {
       members: {
         Brunito: {
           name: 'Brunito',
-          role: 'Founder & Game Director',
+          fullName: 'Bruno Aresu Barella',
+          role: 'Executive producer',
           description:
-            'The mastermind behind it all. Passionate gamer and relentless adventure seeker.',
+            'Executive producer, creative direction, game design, economy, characters and narrative.',
         },
         Maxi: {
           name: 'Maxi',
-          role: 'Legal & Community Manager',
-          description: 'Protects our legal flank and keeps the community enthusiasm thriving.',
+          fullName: 'Máxima Gentili',
+          role: 'Business strategy',
+          description: 'Business strategy, marketing and press.',
         },
         Azul: {
           name: 'Azul',
-          role: 'UI/UX designer, web developer & QA',
-          description:
-            'Interface architect. Blending complex system logic with stunning visual aesthetics.',
+          fullName: 'Azul Talavera',
+          role: 'QA lead',
+          description: 'QA lead, diegetic UI/UX design and web development.',
         },
         Fran: {
           name: 'Fran',
-          role: 'Tech Lead',
-          description:
-            'The code architect. Leading engineering to push performance to the next level.',
+          fullName: 'Francisco Merlini',
+          role: 'QA and tester',
+          description: 'QA and tester.',
         },
         Lucas: {
           name: 'Lucas',
-          role: 'Lead Artist',
+          fullName: 'Lucas Segovia',
+          role: 'Art direction',
           description:
-            'Gamer at heart. Illustrates with pure passion; loves playing, experimenting, and having fun.',
+            'Art direction, 3D modeling, animation, shading and lighting, and promotional art.',
         },
         Nico: {
           name: 'Nico',
-          role: 'Sound Design',
-          description: 'Tech geek, Techno producer, DJ and Developer. I am IronMan.',
+          fullName: 'Nicolás Bugedo',
+          role: 'Sound design',
+          description: 'Sound design, diegetic audio and original soundtrack.',
         },
         Valen: {
           name: 'Valen',
-          role: 'Level Designer & Gameplay Programmer',
-          description:
-            'Level architect. Builds the worlds, programs the gameplay, and shapes the game concepts.',
+          fullName: 'Valentino Bongiorno',
+          role: 'Tech lead',
+          description: 'Tech lead, C# programming (Unity URP), level design and gameplay.',
         },
       },
     },
@@ -167,7 +171,7 @@ export const translations: Record<Language, Translations> = {
       hero: {
         status: 'IN DEVELOPMENT · LAYER 7 PLAYABLE',
         tagline: 'The system is rotten. You are the purge.',
-        genre: 'Tactical twin-stick roguelite shooter · Isometric · PC (Steam)',
+        genre: 'Tactical twin-stick roguelite shooter · Isometric and first person · PC (Steam)',
         play: 'Play the prototype',
         beta: 'Join the beta',
         mobileNotice: 'The prototype needs a keyboard and mouse. Open it on a computer.',
@@ -185,12 +189,13 @@ export const translations: Record<Language, Translations> = {
         window: 'DESKTOP · LAYER 7',
         tag: 'LAYER 7 // APPLICATION',
         title: 'The desktop',
-        intro: 'The first layer is a 90s desktop turned battlefield. Every program is a zone.',
+        intro:
+          'The first layer is a 90s desktop turned battlefield. Every zone is a parody of a program from that era, shown the way the software draws it: windows, icons and pixel grids.',
         hint: 'No need to double-click. One click will do.',
         zones: [
           {
             id: 'paint',
-            name: 'Paint program',
+            name: 'Drawing program',
             file: 'DRAW.EXE',
             line: "The canvas is alive. It doesn't like visitors.",
           },
@@ -201,16 +206,28 @@ export const translations: Record<Language, Translations> = {
             line: 'Cells, formulas, and something moving between the rows.',
           },
           {
+            id: 'sandbox',
+            name: 'Stress test room (optional)',
+            file: 'SANDBOX.EXE',
+            line: 'An optional detour. The floor shifts between waves, and the reward is worth the risk.',
+          },
+          {
             id: 'media',
-            name: 'Media player',
+            name: 'Audio player',
             file: 'PLAYER.EXE',
             line: "The equalizer is pulsing. That's not music.",
           },
           {
             id: 'pinball',
-            name: 'Desktop pinball',
+            name: 'Pinball table',
             file: 'PINBALL.EXE',
             line: 'Lights, bumpers and zero mercy.',
+          },
+          {
+            id: 'explorer',
+            name: 'File explorer (shelter)',
+            file: 'EXPLORER.EXE',
+            line: 'A bunker built from folders. No fighting here: you decide whether to press on or extract.',
           },
           {
             id: 'chat',
@@ -222,7 +239,7 @@ export const translations: Record<Language, Translations> = {
         hydra: {
           name: 'Hydra Browser',
           file: 'HYDRA.EXE',
-          text: 'A mass of windows that never stops opening tabs.',
+          text: 'A mass of browser windows that never stops opening tabs.',
           warning: 'THREAT DETECTED',
         },
       },
@@ -243,8 +260,12 @@ export const translations: Record<Language, Translations> = {
             desc: 'Before the boss you can bail out with your progress, or go all in.',
           },
           {
+            title: 'Two cameras.',
+            desc: "Switch from isometric to first person anytime: from above you see the system, from inside you see the code. In first person, the interface moves into the Keeper's CRT visor.",
+          },
+          {
             title: '90s tech-horror.',
-            desc: 'CRT monitors, green phosphor and original synthwave.',
+            desc: 'Faceted hard-surface 3D with stylized materials, a dark atmosphere and light that comes from the screens themselves. CRT monitors, green phosphor and original synthwave.',
           },
         ],
       },
@@ -294,33 +315,35 @@ export const translations: Record<Language, Translations> = {
         members: [
           {
             name: 'Bruno Aresu Barella',
-            role: 'Executive producer, creative director, game design, economy, characters and narrative.',
+            role: 'Executive producer, creative direction, game design, economy, characters and narrative.',
           },
           {
             name: 'Maxi Gentili',
-            role: 'Community Manager.',
+            role: 'Business strategy, marketing and press.',
           },
           {
             name: 'Azul Talavera',
-            role: 'Interface design (diegetic UI/UX), web development and QA.',
+            role: 'QA lead, diegetic UI/UX design and web development.',
           },
           {
             name: 'Fran Merlini',
-            role: 'Tech lead, C# programming (Unity URP) and core systems architecture.',
+            role: 'QA and tester.',
           },
           {
             name: 'Valen Bongiorno',
-            role: 'Level design, level architecture, gameplay programming and concepts.',
+            role: 'Tech lead, C# programming (Unity URP), level design and gameplay.',
           },
           {
             name: 'Lucas Segovia',
-            role: 'Art direction, 3D modeling, animation, cel-shading and promotional art.',
+            role: 'Art direction, 3D modeling, animation, shading and lighting, and promotional art.',
           },
           {
             name: 'Nico Bugedo',
             role: 'Sound design, diegetic audio and original soundtrack.',
           },
         ],
+        partnersLabel: 'Strategic partners',
+        partners: 'UTN FRC · Lanas Córdoba',
         studio: 'A game by ItsMeGames · Córdoba, Argentina',
       },
       footer: {
@@ -421,43 +444,47 @@ export const translations: Record<Language, Translations> = {
       members: {
         Brunito: {
           name: 'Brunito',
-          role: 'Founder & Game Director',
+          fullName: 'Bruno Aresu Barella',
+          role: 'Producción general',
           description:
-            'El cerebro detrás de todo. Fanático de los videojuegos y de vivir nuevas aventuras.',
+            'Producción general, dirección creativa, game design, economía, personajes y narrativa.',
         },
         Maxi: {
           name: 'Maxi',
-          role: 'Legal & Community Manager',
-          description: 'Cuida nuestras espaldas legales y mantiene viva la llama de la comunidad.',
+          fullName: 'Máxima Gentili',
+          role: 'Estrategia comercial',
+          description: 'Estrategia comercial, marketing y prensa.',
         },
         Azul: {
           name: 'Azul',
-          role: 'UI/UX designer, web developer & QA',
-          description:
-            'Arquitecta de interfaces. Fusiona los requisitos del sistema con un diseño visual impactante.',
+          fullName: 'Azul Talavera',
+          role: 'QA lead',
+          description: 'QA lead, diseño de interfaces (UI/UX diegética) y desarrollo web.',
         },
         Fran: {
           name: 'Fran',
-          role: 'Tech Lead',
-          description:
-            'El arquitecto del código. Lidera la tecnología para llevar el rendimiento al siguiente nivel.',
+          fullName: 'Francisco Merlini',
+          role: 'QA y tester',
+          description: 'QA y tester.',
         },
         Lucas: {
           name: 'Lucas',
-          role: 'Lead Artist',
+          fullName: 'Lucas Segovia',
+          role: 'Dirección de arte',
           description:
-            'Fanático de los videojuegos. Dibuja con el corazón; su pasión es jugar y divertirse.',
+            'Dirección de arte, modelado 3D, animación, shading e iluminación y arte promocional.',
         },
         Nico: {
           name: 'Nico',
-          role: 'Sound Design',
-          description: 'Gordo compu, productor Techno, DJ y Developer. I am IronMan.',
+          fullName: 'Nicolás Bugedo',
+          role: 'Diseño de sonido',
+          description: 'Diseño de sonido, audio diegético y banda sonora original.',
         },
         Valen: {
           name: 'Valen',
-          role: 'Level Designer & Gameplay Programmer',
-          description:
-            'Arquitecto de niveles. Diseña los mundos, programa el gameplay y le da forma a los conceptos del juego.',
+          fullName: 'Valentino Bongiorno',
+          role: 'Tech lead',
+          description: 'Tech lead, programación C# (Unity URP), level design y gameplay.',
         },
       },
     },
@@ -518,7 +545,7 @@ export const translations: Record<Language, Translations> = {
       hero: {
         status: 'EN DESARROLLO · CAPA 7 JUGABLE',
         tagline: 'El sistema está podrido. Vos sos la purga.',
-        genre: 'Roguelite twin-stick shooter táctico · Isométrico · PC (Steam)',
+        genre: 'Roguelite twin-stick shooter táctico · Isométrico y primera persona · PC (Steam)',
         play: 'Jugar el prototipo',
         beta: 'Anotarme a la beta',
         mobileNotice: 'El prototipo necesita teclado y mouse. Abrilo desde una compu.',
@@ -537,7 +564,7 @@ export const translations: Record<Language, Translations> = {
         tag: 'CAPA 7 // APLICACIÓN',
         title: 'El escritorio',
         intro:
-          'La primera capa es un escritorio de los 90 convertido en campo de batalla. Cada programa es una zona.',
+          'La primera capa es un escritorio de los 90 convertido en campo de batalla. Cada zona es la parodia de un programa de la época, mostrada como la dibuja el software: ventanas, íconos y grillas de píxeles.',
         hint: 'No hace falta doble clic. Con uno alcanza.',
         zones: [
           {
@@ -553,16 +580,28 @@ export const translations: Record<Language, Translations> = {
             line: 'Celdas, fórmulas y algo que se mueve entre las filas.',
           },
           {
+            id: 'sandbox',
+            name: 'Sala de pruebas de estrés (opcional)',
+            file: 'SANDBOX.EXE',
+            line: 'Un desvío opcional. El piso cambia entre oleadas, y la recompensa vale el riesgo.',
+          },
+          {
             id: 'media',
-            name: 'Reproductor multimedia',
+            name: 'Reproductor de audio',
             file: 'REPRODUCTOR.EXE',
             line: 'El ecualizador late. No es música.',
           },
           {
             id: 'pinball',
-            name: 'Pinball de escritorio',
+            name: 'Mesa de pinball',
             file: 'PINBALL.EXE',
             line: 'Luces, rebotes y cero piedad.',
+          },
+          {
+            id: 'explorer',
+            name: 'Explorador de archivos (refugio)',
+            file: 'EXPLORADOR.EXE',
+            line: 'Un búnker hecho de carpetas. Acá no se pelea: se decide si seguir o extraer.',
           },
           {
             id: 'chat',
@@ -574,7 +613,7 @@ export const translations: Record<Language, Translations> = {
         hydra: {
           name: 'Hydra Browser',
           file: 'HYDRA.EXE',
-          text: 'Una masa de ventanas que no deja de abrir pestañas.',
+          text: 'Una masa de ventanas de navegador que no deja de abrir pestañas.',
           warning: 'AMENAZA DETECTADA',
         },
       },
@@ -595,8 +634,12 @@ export const translations: Record<Language, Translations> = {
             desc: 'Antes del jefe podés retirarte con tu progreso o jugártela por todo.',
           },
           {
+            title: 'Dos cámaras.',
+            desc: 'Pasá de isométrico a primera persona cuando quieras: arriba ves el sistema, adentro ves el código. En primera persona, la interfaz pasa al visor CRT del Keeper.',
+          },
+          {
             title: 'Tech-horror noventero.',
-            desc: 'Monitores CRT, fósforo verde y synthwave original.',
+            desc: '3D facetado de superficies duras con materiales estilizados, atmósfera oscura y luz que sale de las propias pantallas. Monitores CRT, fósforo verde y synthwave original.',
           },
         ],
       },
@@ -651,29 +694,31 @@ export const translations: Record<Language, Translations> = {
           },
           {
             name: 'Maxi Gentili',
-            role: 'Community Manager.',
+            role: 'Estrategia comercial, marketing y prensa.',
           },
           {
             name: 'Azul Talavera',
-            role: 'Diseño de interfaces (UI/UX diegética), desarrollo web y QA.',
+            role: 'QA lead, diseño de interfaces (UI/UX diegética) y desarrollo web.',
           },
           {
             name: 'Fran Merlini',
-            role: 'Tech lead, programación C# (Unity URP) y arquitectura de sistemas core.',
+            role: 'QA y tester.',
           },
           {
             name: 'Valen Bongiorno',
-            role: 'Level design, arquitectura de niveles, programación de gameplay y conceptos.',
+            role: 'Tech lead, programación C# (Unity URP), level design y gameplay.',
           },
           {
             name: 'Lucas Segovia',
-            role: 'Dirección de arte, modelado 3D, animación, cel-shading y arte promocional.',
+            role: 'Dirección de arte, modelado 3D, animación, shading e iluminación y arte promocional.',
           },
           {
             name: 'Nico Bugedo',
             role: 'Diseño de sonido, audio diegético y banda sonora original.',
           },
         ],
+        partnersLabel: 'Socios estratégicos',
+        partners: 'UTN FRC · Lanas Córdoba',
         studio: 'Un juego de ItsMeGames · Córdoba, Argentina',
       },
       footer: {

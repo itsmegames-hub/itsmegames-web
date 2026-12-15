@@ -3,10 +3,12 @@
 import { useState, type ComponentType } from 'react';
 import {
   ChatIcon,
+  ExplorerIcon,
   HydraIcon,
   MediaIcon,
   PaintIcon,
   PinballIcon,
+  SandboxIcon,
   SheetIcon,
 } from '@/app/kernelkeepergame/_components/PixelIcons';
 import { Window } from '@/app/kernelkeepergame/_components/Window';
@@ -15,8 +17,10 @@ import { useLanguage } from '@/lib/i18n/LanguageContext';
 const ICONS: Record<string, ComponentType<{ className?: string }>> = {
   paint: PaintIcon,
   sheet: SheetIcon,
+  sandbox: SandboxIcon,
   media: MediaIcon,
   pinball: PinballIcon,
+  explorer: ExplorerIcon,
   chat: ChatIcon,
 };
 
