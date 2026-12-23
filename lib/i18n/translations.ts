@@ -31,9 +31,9 @@ export const translations: Record<Language, Translations> = {
       layer8: {
         title: 'THE KERNEL KEEPER',
         status: 'IN DEVELOPMENT',
-        stage: 'Layer 7 playable',
+        stage: 'Chapter 1 playable',
         tagline: 'The system is rotten. You are the purge.',
-        hook: 'A tactical twin-stick roguelite on a 90s desktop turned battlefield.',
+        hook: 'A tactical twin-stick roguelite against a virus that returns in every era of the PC. It starts in 1995.',
         tags: ['Roguelite', 'TwinStick', 'TechHorror'],
       },
     },
@@ -59,7 +59,7 @@ export const translations: Record<Language, Translations> = {
         {
           year: '2026',
           title: 'First Playable Prototype',
-          description: 'Layer 7 of The Kernel Keeper is now playable in the browser.',
+          description: 'Chapter 1 of The Kernel Keeper is now playable in the browser.',
         },
       ],
     },
@@ -169,7 +169,7 @@ export const translations: Record<Language, Translations> = {
         artPending: 'ART PENDING',
       },
       hero: {
-        status: 'IN DEVELOPMENT · LAYER 7 PLAYABLE',
+        status: 'IN DEVELOPMENT · CHAPTER 1 PLAYABLE',
         tagline: 'The system is rotten. You are the purge.',
         genre: 'Tactical twin-stick roguelite shooter · Isometric and first person · PC (Steam)',
         play: 'Play the prototype',
@@ -182,15 +182,15 @@ export const translations: Record<Language, Translations> = {
         lines: [
           'A cyberterrorist virus threatens to shut down the global network. The infected system belongs to **Vanguard Mainframes**.',
           'As a last resort, a technician plugs in an emergency USB drive: **the KERNEL Keeper**, a purge protocol.',
-          "Your mission starts on the desktop. But Vanguard is hiding something… and the deeper you go, the more you'll uncover.",
+          "Your mission starts on a 1995 desktop. But the infection won't stay there… and Vanguard is hiding something.",
         ],
       },
       layer7: {
-        window: 'DESKTOP · LAYER 7',
-        tag: 'LAYER 7 // APPLICATION',
+        window: 'DESKTOP · 1995',
+        tag: 'CHAPTER 1 // 1995',
         title: 'The desktop',
         intro:
-          'The first layer is a 90s desktop turned battlefield. Every zone is a parody of a program from that era, shown the way the software draws it: windows, icons and pixel grids.',
+          'The first chapter is a 90s desktop turned battlefield. Every zone is a parody of a program from that era, shown the way the software draws it: windows, icons and pixel grids.',
         hint: 'No need to double-click. One click will do.',
         zones: [
           {
@@ -212,10 +212,10 @@ export const translations: Record<Language, Translations> = {
             line: 'An optional detour. The floor shifts between waves, and the reward is worth the risk.',
           },
           {
-            id: 'media',
-            name: 'Audio player',
-            file: 'PLAYER.EXE',
-            line: "The equalizer is pulsing. That's not music.",
+            id: 'mail',
+            name: 'Email program',
+            file: 'MAIL.EXE',
+            line: '9,999 unread messages. All of them want you dead.',
           },
           {
             id: 'pinball',
@@ -275,9 +275,14 @@ export const translations: Record<Language, Translations> = {
       },
       locked: {
         window: 'DRIVE D:\\',
-        title: 'DRIVE NOT MOUNTED — Restricted access',
-        text: 'The deeper layers of the system: coming soon.',
-        detail: 'ENCRYPTED SECTORS · READ DENIED',
+        title: 'RESTORE POINT UNAVAILABLE',
+        text: 'You cleaned the system in 1995. The infection waited.',
+        eras: [
+          { year: '1995', label: 'CHAPTER 1 · PLAYABLE', playable: true },
+          { year: '2001', label: 'ACCESS DENIED' },
+          { year: '2009', label: 'ACCESS DENIED' },
+          { year: '2021', label: 'ACCESS DENIED' },
+        ],
         retry: 'Retry',
       },
       signup: {
@@ -358,7 +363,7 @@ export const translations: Record<Language, Translations> = {
         lines: [
           'KERNEL_KEEPER.SYS stopped responding. Stop code: 0xC0FFEE.',
           "Relax, you didn't break anything. This is the ItsMeGames team saying hi.",
-          'Thanks for digging this deep. The deeper layers are still compiling.',
+          'Thanks for digging this deep. The next chapters are still compiling.',
         ],
         dismiss: 'Press any key to return to the system _',
       },
@@ -404,9 +409,9 @@ export const translations: Record<Language, Translations> = {
       layer8: {
         title: 'THE KERNEL KEEPER',
         status: 'EN DESARROLLO',
-        stage: 'Capa 7 jugable',
+        stage: 'Capítulo 1 jugable',
         tagline: 'El sistema está podrido. Vos sos la purga.',
-        hook: 'Roguelite twin-stick táctico en un escritorio de los 90 convertido en campo de batalla.',
+        hook: 'Un roguelite twin-stick táctico contra un virus que vuelve en cada época de la computadora. Empieza en 1995.',
         tags: ['Roguelite', 'TwinStick', 'TechHorror'],
       },
     },
@@ -433,7 +438,7 @@ export const translations: Record<Language, Translations> = {
         {
           year: '2026',
           title: 'Primer prototipo jugable',
-          description: 'La Capa 7 de The Kernel Keeper ya se puede jugar en el navegador.',
+          description: 'El Capítulo 1 de The Kernel Keeper ya se puede jugar en el navegador.',
         },
       ],
     },
@@ -543,7 +548,7 @@ export const translations: Record<Language, Translations> = {
         artPending: 'ARTE PENDIENTE',
       },
       hero: {
-        status: 'EN DESARROLLO · CAPA 7 JUGABLE',
+        status: 'EN DESARROLLO · CAPÍTULO 1 JUGABLE',
         tagline: 'El sistema está podrido. Vos sos la purga.',
         genre: 'Roguelite twin-stick shooter táctico · Isométrico y primera persona · PC (Steam)',
         play: 'Jugar el prototipo',
@@ -556,15 +561,15 @@ export const translations: Record<Language, Translations> = {
         lines: [
           'Un virus ciberterrorista amenaza con apagar la red global. El sistema infectado pertenece a **Vanguard Mainframes**.',
           'Como último recurso, un técnico conecta un pendrive de emergencia: **el KERNEL Keeper**, un protocolo de purga.',
-          'Tu misión empieza en el escritorio. Pero Vanguard oculta algo… y cuanto más bajes, más vas a descubrir.',
+          'Tu misión empieza en un escritorio de 1995. Pero la infección no se queda ahí… y Vanguard oculta algo.',
         ],
       },
       layer7: {
-        window: 'ESCRITORIO · CAPA 7',
-        tag: 'CAPA 7 // APLICACIÓN',
+        window: 'ESCRITORIO · 1995',
+        tag: 'CAPÍTULO 1 // 1995',
         title: 'El escritorio',
         intro:
-          'La primera capa es un escritorio de los 90 convertido en campo de batalla. Cada zona es la parodia de un programa de la época, mostrada como la dibuja el software: ventanas, íconos y grillas de píxeles.',
+          'El primer capítulo es un escritorio de los 90 convertido en campo de batalla. Cada zona es la parodia de un programa de la época, mostrada como la dibuja el software: ventanas, íconos y grillas de píxeles.',
         hint: 'No hace falta doble clic. Con uno alcanza.',
         zones: [
           {
@@ -586,10 +591,10 @@ export const translations: Record<Language, Translations> = {
             line: 'Un desvío opcional. El piso cambia entre oleadas, y la recompensa vale el riesgo.',
           },
           {
-            id: 'media',
-            name: 'Reproductor de audio',
-            file: 'REPRODUCTOR.EXE',
-            line: 'El ecualizador late. No es música.',
+            id: 'mail',
+            name: 'Programa de correo',
+            file: 'CORREO.EXE',
+            line: '9.999 mensajes sin leer. Todos quieren matarte.',
           },
           {
             id: 'pinball',
@@ -650,9 +655,14 @@ export const translations: Record<Language, Translations> = {
       },
       locked: {
         window: 'UNIDAD D:\\',
-        title: 'UNIDAD NO MONTADA — Acceso restringido',
-        text: 'Las capas más profundas del sistema: próximamente.',
-        detail: 'SECTORES CIFRADOS · LECTURA DENEGADA',
+        title: 'PUNTO DE RESTAURACIÓN NO DISPONIBLE',
+        text: 'Limpiaste el sistema en 1995. La infección esperó.',
+        eras: [
+          { year: '1995', label: 'CAPÍTULO 1 · JUGABLE', playable: true },
+          { year: '2001', label: 'ACCESO DENEGADO' },
+          { year: '2009', label: 'ACCESO DENEGADO' },
+          { year: '2021', label: 'ACCESO DENEGADO' },
+        ],
         retry: 'Reintentar',
       },
       signup: {
@@ -733,7 +743,7 @@ export const translations: Record<Language, Translations> = {
         lines: [
           'KERNEL_KEEPER.SYS dejó de responder. Código de detención: 0xC0FFEE.',
           'Tranquilo: no rompiste nada. Es el equipo de ItsMeGames saludándote.',
-          'Gracias por bajar hasta acá. Las capas más profundas todavía se están compilando.',
+          'Gracias por bajar hasta acá. Los próximos capítulos todavía se están compilando.',
         ],
         dismiss: 'Presioná cualquier tecla para volver al sistema _',
       },

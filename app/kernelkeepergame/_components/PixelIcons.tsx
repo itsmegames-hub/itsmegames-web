@@ -69,20 +69,23 @@ export function SheetIcon({ className }: IconProps) {
   );
 }
 
-/** Reproductor: ecualizador */
-export function MediaIcon({ className }: IconProps) {
+/** Correo: sobre cerrado con contador de no leídos */
+export function MailIcon({ className }: IconProps) {
   return (
     <Pixels
       className={className}
       rects={[
-        [1, 2, 14, 12, K],
-        [2, 3, 12, 10, '#020403'],
-        [3, 9, 2, 3, N],
-        [6, 6, 2, 6, N],
-        [9, 4, 2, 8, Y],
-        [12, 7, 1, 5, N],
-        [6, 5, 2, 1, R],
-        [9, 3, 2, 1, R],
+        [1, 4, 14, 10, K],
+        [2, 5, 12, 8, W],
+        [2, 5, 2, 1, G],
+        [4, 6, 2, 1, G],
+        [6, 7, 4, 1, G],
+        [10, 6, 2, 1, G],
+        [12, 5, 2, 1, G],
+        [2, 12, 12, 1, G],
+        [10, 1, 5, 5, K],
+        [11, 2, 3, 3, R],
+        [12, 3, 1, 1, W],
       ]}
     />
   );

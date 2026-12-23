@@ -20,13 +20,13 @@ const META = {
   en: {
     title: 'The Kernel Keeper | ItsMeGames',
     description:
-      'The system is rotten. You are the purge. A tactical twin-stick roguelite shooter set on a 90s desktop turned battlefield. Play the prototype.',
+      'The system is rotten. You are the purge. A tactical twin-stick roguelite against an infection that returns in every era of the PC. Play the prototype.',
     locale: 'en_US',
   },
   es: {
     title: 'The Kernel Keeper | ItsMeGames',
     description:
-      'El sistema está podrido. Vos sos la purga. Un roguelite twin-stick shooter táctico en un escritorio de los 90 convertido en campo de batalla. Jugá el prototipo.',
+      'El sistema está podrido. Vos sos la purga. Un roguelite twin-stick táctico contra una infección que vuelve en cada época de la computadora. Jugá el prototipo.',
     locale: 'es_AR',
   },
 };

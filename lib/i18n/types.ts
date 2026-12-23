@@ -116,7 +116,13 @@ export interface Translations {
     };
     howToPlay: { window: string; title: string; items: { title: string; desc: string }[] };
     dilemma: { pre: string; question: string };
-    locked: { window: string; title: string; text: string; detail: string; retry: string };
+    locked: {
+      window: string;
+      title: string;
+      text: string;
+      eras: { year: string; label: string; playable?: boolean }[];
+      retry: string;
+    };
     signup: {
       window: string;
       title: string;

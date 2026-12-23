@@ -137,7 +137,7 @@ export function Dilemma() {
   );
 }
 
-/* ---------- Próximamente: unidad no montada (el botón Reintentar abre el easter egg) ---------- */
+/* ---------- Próximamente: punto de restauración por épocas (el botón Reintentar abre el easter egg) ---------- */
 
 export function LockedDrive({ onRetry }: { onRetry: () => void }) {
   const { t } = useLanguage();
@@ -155,8 +155,19 @@ export function LockedDrive({ onRetry }: { onRetry: () => void }) {
         <LockedDriveIcon className="w-16 h-16 shrink-0" />
         <div className="flex-1">
           <h2 className="text-3xl sm:text-4xl text-[#111] mb-2">{locked.title}</h2>
-          <p className="text-[#222] mb-1">{locked.text}</p>
-          <p className="kk-display text-lg text-[#6b4700] mb-5">{locked.detail}</p>
+          <p className="text-[#222] mb-3">{locked.text}</p>
+          <ul className="kk-terminal kk-display text-lg sm:text-xl px-4 py-3 mb-5 space-y-0.5 w-full sm:w-fit">
+            {locked.eras.map((era) => (
+              <li
+                key={era.year}
+                className="flex flex-wrap gap-x-3"
+                style={{ color: era.playable ? '#00e5ff' : '#7f93a1' }}
+              >
+                <span>[{era.year}]</span>
+                <span>{era.label}</span>
+              </li>
+            ))}
+          </ul>
           <button
             type="button"
             onClick={onRetry}
