@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { useState, type ComponentType } from 'react';
 import {
   ChatIcon,
@@ -24,6 +25,15 @@ const ICONS: Record<string, ComponentType<{ className?: string }>> = {
   chat: ChatIcon,
 };
 
+/** Capturas reales del juego por zona. Las zonas sin captura muestran "arte pendiente". */
+const ZONE_ART: Record<string, string> = {
+  paint: '/kernelkeeper/zones/paint.jpg',
+  sheet: '/kernelkeeper/zones/sheet.jpg',
+  sandbox: '/kernelkeeper/zones/sandbox.jpg',
+  mail: '/kernelkeeper/zones/mail.jpg',
+  pinball: '/kernelkeeper/zones/pinball.jpg',
+};
+
 export default function Layer7() {
   const { t } = useLanguage();
   const { layer7, ui } = t.kernelKeeper;
@@ -32,6 +42,8 @@ export default function Layer7() {
   const isHydra = selected === 'hydra';
   const zone = layer7.zones.find((z) => z.id === selected);
   const SelectedIcon = isHydra ? HydraIcon : ICONS[selected];
+  const art = ZONE_ART[selected];
+  const artName = isHydra ? layer7.hydra.name : zone?.name;
 
   const iconBtn =
     'group flex flex-col items-center gap-1.5 p-2 w-[112px] text-center outline-offset-2';
@@ -117,9 +129,20 @@ export default function Layer7() {
                     </>
                   )
                 )}
-                <div className="kk-art-pending aspect-video flex items-center justify-center text-2xl">
-                  {ui.artPending}
-                </div>
+                {art ? (
+                  <Image
+                    src={art}
+                    alt={`${artName} · The Kernel Keeper`}
+                    width={1600}
+                    height={900}
+                    sizes="(min-width: 640px) 36rem, 100vw"
+                    className="w-full aspect-video object-cover border border-[#7b7f83]"
+                  />
+                ) : (
+                  <div className="kk-art-pending aspect-video flex items-center justify-center text-2xl">
+                    {ui.artPending}
+                  </div>
+                )}
               </div>
             </div>
           </div>

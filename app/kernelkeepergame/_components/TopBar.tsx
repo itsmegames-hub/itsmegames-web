@@ -39,13 +39,13 @@ export default function TopBar({ fx, onToggleFx, legible, onToggleLegible }: Top
           className="flex items-center gap-1.5 sm:gap-2"
         >
           <div role="group" aria-label={t.switch.ariaLabel} className="flex">
-            {(['es', 'en'] as const).map((lang) => (
+            {(['es', 'en', 'pt'] as const).map((lang) => (
               <button
                 key={lang}
                 type="button"
                 onClick={() => setLanguage(lang)}
                 aria-pressed={language === lang}
-                title={lang === 'es' ? t.switch.esTitle : t.switch.enTitle}
+                title={t.switch[`${lang}Title`]}
                 className={`${chip} ${language === lang ? chipOn : chipOff} ${lang === 'es' ? '' : '-ml-px'}`}
               >
                 {lang.toUpperCase()}

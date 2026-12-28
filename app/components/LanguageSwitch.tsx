@@ -3,11 +3,14 @@
 import { Globe } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
+import type { Language } from '@/lib/i18n/types';
 
 interface LanguageSwitchProps {
   className?: string;
   compact?: boolean;
 }
+
+const LANGUAGES: Language[] = ['en', 'es', 'pt'];
 
 export default function LanguageSwitch({ className = '', compact = false }: LanguageSwitchProps) {
   const { language, setLanguage, t } = useLanguage();
@@ -23,53 +26,31 @@ export default function LanguageSwitch({ className = '', compact = false }: Lang
       </div>
 
       <div className="relative flex items-center">
-        {/* EN Button */}
-        <button
-          type="button"
-          onClick={() => setLanguage('en')}
-          aria-pressed={language === 'en'}
-          title={t.switch.enTitle}
-          className={`relative z-10 font-fredoka font-semibold uppercase tracking-wider transition-colors duration-200 cursor-pointer ${
-            compact ? 'px-2 py-0.5 text-[11px]' : 'px-2.5 py-1 text-xs'
-          } ${
-            language === 'en'
-              ? 'text-brand-dark font-bold'
-              : 'text-gray-500 hover:text-brand-green'
-          }`}
-        >
-          EN
-          {language === 'en' && (
-            <motion.div
-              layoutId="lang-active-pill"
-              className="absolute inset-0 bg-white rounded-full shadow-[0_2px_8px_rgba(24,122,52,0.15)] border border-brand-green/20 -z-10"
-              transition={{ type: 'spring', stiffness: 450, damping: 30 }}
-            />
-          )}
-        </button>
-
-        {/* ES Button */}
-        <button
-          type="button"
-          onClick={() => setLanguage('es')}
-          aria-pressed={language === 'es'}
-          title={t.switch.esTitle}
-          className={`relative z-10 font-fredoka font-semibold uppercase tracking-wider transition-colors duration-200 cursor-pointer ${
-            compact ? 'px-2 py-0.5 text-[11px]' : 'px-2.5 py-1 text-xs'
-          } ${
-            language === 'es'
-              ? 'text-brand-dark font-bold'
-              : 'text-gray-500 hover:text-brand-green'
-          }`}
-        >
-          ES
-          {language === 'es' && (
-            <motion.div
-              layoutId="lang-active-pill"
-              className="absolute inset-0 bg-white rounded-full shadow-[0_2px_8px_rgba(24,122,52,0.15)] border border-brand-green/20 -z-10"
-              transition={{ type: 'spring', stiffness: 450, damping: 30 }}
-            />
-          )}
-        </button>
+        {LANGUAGES.map((lang) => (
+          <button
+            key={lang}
+            type="button"
+            onClick={() => setLanguage(lang)}
+            aria-pressed={language === lang}
+            title={t.switch[`${lang}Title`]}
+            className={`relative z-10 font-fredoka font-semibold uppercase tracking-wider transition-colors duration-200 cursor-pointer ${
+              compact ? 'px-2 py-0.5 text-[11px]' : 'px-2.5 py-1 text-xs'
+            } ${
+              language === lang
+                ? 'text-brand-dark font-bold'
+                : 'text-gray-500 hover:text-brand-green'
+            }`}
+          >
+            {lang.toUpperCase()}
+            {language === lang && (
+              <motion.div
+                layoutId="lang-active-pill"
+                className="absolute inset-0 bg-white rounded-full shadow-[0_2px_8px_rgba(24,122,52,0.15)] border border-brand-green/20 -z-10"
+                transition={{ type: 'spring', stiffness: 450, damping: 30 }}
+              />
+            )}
+          </button>
+        ))}
       </div>
     </div>
   );

@@ -21,7 +21,7 @@ function getInitialLanguage(): Language {
   }
 
   const language = document.documentElement.dataset.lang;
-  return language === 'es' || language === 'en' ? language : 'en';
+  return language === 'es' || language === 'en' || language === 'pt' ? language : 'en';
 }
 
 function subscribeToLanguage() {
@@ -62,7 +62,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   };
 
   const toggleLanguage = () => {
-    setLanguage(language === 'en' ? 'es' : 'en');
+    setLanguage(language === 'en' ? 'es' : language === 'es' ? 'pt' : 'en');
   };
 
   return (

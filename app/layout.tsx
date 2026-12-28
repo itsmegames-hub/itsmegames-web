@@ -8,10 +8,11 @@ import '@/styles/globals.css';
 
 const languagePreferenceScript = `
   try {
+    const supported = ['en', 'es', 'pt'];
     const urlLanguage = new URLSearchParams(location.search).get('lang');
-    if (urlLanguage === 'es' || urlLanguage === 'en') localStorage.setItem('itsmegames_lang', urlLanguage);
+    if (supported.includes(urlLanguage)) localStorage.setItem('itsmegames_lang', urlLanguage);
     const storedLanguage = localStorage.getItem('itsmegames_lang');
-    const language = storedLanguage === 'es' || storedLanguage === 'en' ? storedLanguage : 'en';
+    const language = supported.includes(storedLanguage) ? storedLanguage : 'en';
     document.documentElement.lang = language;
     document.documentElement.dataset.lang = language;
   } catch {
@@ -88,7 +89,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     >
       <head>
         <style>{`
-          html[data-lang='es']:not([data-language-ready]) body {
+          html:not([data-lang='en']):not([data-language-ready]) body {
             visibility: hidden;
             animation: itsmegames-lang-reveal 0s linear 1.5s forwards;
           }
@@ -99,7 +100,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           }
         `}</style>
         <noscript>
-          <style>{`html[data-lang='es'] body { visibility: visible !important; }`}</style>
+          <style>{`html:not([data-lang='en']) body { visibility: visible !important; }`}</style>
         </noscript>
         <Script id="language-preference" strategy="beforeInteractive">
           {languagePreferenceScript}

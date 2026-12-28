@@ -29,6 +29,12 @@ const META = {
       'El sistema está podrido. Vos sos la purga. Un roguelite twin-stick táctico contra una infección que vuelve en cada época de la computadora. Jugá el prototipo.',
     locale: 'es_AR',
   },
+  pt: {
+    title: 'The Kernel Keeper | ItsMeGames',
+    description:
+      'O sistema está podre. Você é o expurgo. Um roguelite twin-stick tático contra uma infecção que volta em cada época do computador. Jogue o protótipo.',
+    locale: 'pt_BR',
+  },
 };
 
 // El sitio no tiene rutas por idioma: /kernelkeepergame?lang=es da la versión en español
@@ -39,14 +45,20 @@ export async function generateMetadata({
   searchParams: Promise<{ lang?: string }>;
 }): Promise<Metadata> {
   const { lang } = await searchParams;
-  const meta = lang === 'es' ? META.es : META.en;
+  const locale = lang === 'es' || lang === 'pt' ? lang : 'en';
+  const meta = META[locale];
+  const path = locale === 'en' ? '/kernelkeepergame' : `/kernelkeepergame?lang=${locale}`;
 
   return {
     title: meta.title,
     description: meta.description,
     alternates: {
-      canonical: lang === 'es' ? '/kernelkeepergame?lang=es' : '/kernelkeepergame',
-      languages: { en: '/kernelkeepergame', es: '/kernelkeepergame?lang=es' },
+      canonical: path,
+      languages: {
+        en: '/kernelkeepergame',
+        es: '/kernelkeepergame?lang=es',
+        pt: '/kernelkeepergame?lang=pt',
+      },
     },
     openGraph: {
       type: 'website',
@@ -54,7 +66,7 @@ export async function generateMetadata({
       title: meta.title,
       description: meta.description,
       locale: meta.locale,
-      url: lang === 'es' ? '/kernelkeepergame?lang=es' : '/kernelkeepergame',
+      url: path,
     },
     twitter: {
       card: 'summary_large_image',

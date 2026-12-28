@@ -302,16 +302,7 @@ export const translations: Record<Language, Translations> = {
         title: 'Leave us feedback',
         prompt:
           'Played the prototype? Tell us what worked, what broke, or what you want to see. We read every message.',
-        messageLabel: 'Your feedback',
-        messagePlaceholder: '> type your message here…',
-        emailLabel: 'Email (optional, if you want a reply)',
-        emailPlaceholder: 'user@sector.com',
-        submit: '> SEND FEEDBACK',
-        loading: 'Transmitting packet…',
-        success: 'Feedback received. Thanks for helping us build the game!',
-        empty: 'ERROR 0x0D: the message is empty. Write something before sending.',
-        invalidEmail: "ERROR 0x0E: that email isn't valid. Fix it or leave it blank.",
-        error: "ERROR 0x1F: couldn't reach the server. Please try again later.",
+        cta: '> OPEN FEEDBACK FORM',
       },
       credits: {
         window: 'CREDITS.LOG',
@@ -372,6 +363,7 @@ export const translations: Record<Language, Translations> = {
       ariaLabel: 'Language selector',
       enTitle: 'English',
       esTitle: 'Spanish',
+      ptTitle: 'Portuguese',
     },
     notFound: {
       description:
@@ -682,16 +674,7 @@ export const translations: Record<Language, Translations> = {
         title: 'Dejanos tu feedback',
         prompt:
           '¿Jugaste el prototipo? Contanos qué te gustó, qué falló o qué te gustaría ver. Leemos todos los mensajes.',
-        messageLabel: 'Tu feedback',
-        messagePlaceholder: '> escribí tu mensaje acá…',
-        emailLabel: 'Email (opcional, si querés que te respondamos)',
-        emailPlaceholder: 'usuario@sector.com',
-        submit: '> ENVIAR FEEDBACK',
-        loading: 'Transmitiendo paquete…',
-        success: '¡Feedback recibido! Gracias por ayudarnos a construir el juego.',
-        empty: 'ERROR 0x0D: el mensaje está vacío. Escribí algo antes de enviar.',
-        invalidEmail: 'ERROR 0x0E: el mail no es válido. Corregilo o dejalo vacío.',
-        error: 'ERROR 0x1F: no pudimos conectar con el servidor. Probá de nuevo más tarde.',
+        cta: '> ABRIR FORMULARIO',
       },
       credits: {
         window: 'CREDITS.LOG',
@@ -752,11 +735,384 @@ export const translations: Record<Language, Translations> = {
       ariaLabel: 'Selector de idioma',
       enTitle: 'Inglés',
       esTitle: 'Español',
+      ptTitle: 'Portugués',
     },
     notFound: {
       description:
         'Te has salido del mapa. El archivo que buscas ha sido eliminado o nunca existió en este sector.',
       respawn: 'Respawn (Volver al Inicio)',
+    },
+  },
+  pt: {
+    navbar: {
+      home: 'Início',
+      games: 'Jogos',
+      story: 'História',
+      team: 'Equipe',
+      sponsors: 'Parceiros',
+    },
+    hero: {
+      titleLine1: 'DE JOGADORES',
+      titleLine2Pre: 'A ',
+      titleLine2Highlight: 'CRIADORES',
+      description:
+        'Criando mundos que inspiram. Transformamos nossa paixão por games em experiências interativas únicas.',
+      badge: 'Córdoba, Argentina • Estúdio indie',
+      explore: 'Explorar',
+      playPrototype: 'Jogar o protótipo',
+    },
+    games: {
+      badge: 'Laboratório de ideias',
+      titlePre: 'Jogos em ',
+      titleHighlight: 'desenvolvimento',
+      subtitle:
+        'Os projetos que estão tomando forma no coração da ItsMeGames. Onde o código encontra a criatividade.',
+      statusLabel: 'STATUS',
+      viewGame: 'Ver o jogo',
+      playPrototype: 'Jogar o protótipo',
+      layer8: {
+        title: 'THE KERNEL KEEPER',
+        status: 'EM DESENVOLVIMENTO',
+        stage: 'Capítulo 1 jogável',
+        tagline: 'O sistema está podre. Você é o expurgo.',
+        hook: 'Um roguelite twin-stick tático contra um vírus que volta em cada época do computador. Começa em 1995.',
+        tags: ['Roguelite', 'TwinStick', 'TechHorror'],
+      },
+    },
+    about: {
+      title: 'Nossa evolução',
+      subtitle: 'O caminho de um hobby de fim de semana até um estúdio criativo de jogos.',
+      milestones: [
+        {
+          year: '2020',
+          title: 'O começo',
+          description:
+            'Nasce durante a pandemia como um hobby compartilhado e um canal de streaming.',
+        },
+        {
+          year: '2021',
+          title: 'Comunidade e streaming',
+          description: 'O canal da Twitch itsmegames_ vira um ponto de encontro.',
+        },
+        {
+          year: '2026',
+          title: 'Nasce o estúdio',
+          description: 'A ItsMeGames vira um estúdio indie e começa The Kernel Keeper.',
+        },
+        {
+          year: '2026',
+          title: 'Primeiro protótipo jogável',
+          description: 'O Capítulo 1 de The Kernel Keeper já pode ser jogado no navegador.',
+        },
+      ],
+    },
+    team: {
+      title: 'A família',
+      subtitle: 'As mentes apaixonadas por trás da magia.',
+      viewInfo: 'Ver info',
+      members: {
+        Brunito: {
+          name: 'Brunito',
+          fullName: 'Bruno Aresu Barella',
+          role: 'Produtor executivo',
+          description:
+            'Produtor executivo, direção criativa, game design, economia, personagens e narrativa.',
+        },
+        Maxi: {
+          name: 'Maxi',
+          fullName: 'Máxima Gentili',
+          role: 'Estratégia comercial',
+          description: 'Estratégia comercial, marketing e imprensa.',
+        },
+        Azul: {
+          name: 'Azul',
+          fullName: 'Azul Talavera',
+          role: 'QA lead',
+          description: 'QA lead, design de interfaces (UI/UX diegética) e desenvolvimento web.',
+        },
+        Fran: {
+          name: 'Fran',
+          fullName: 'Francisco Merlini',
+          role: 'QA e tester',
+          description: 'QA e tester.',
+        },
+        Lucas: {
+          name: 'Lucas',
+          fullName: 'Lucas Segovia',
+          role: 'Direção de arte',
+          description:
+            'Direção de arte, modelagem 3D, animação, shading e iluminação, e arte promocional.',
+        },
+        Nico: {
+          name: 'Nico',
+          fullName: 'Nicolás Bugedo',
+          role: 'Design de som',
+          description: 'Design de som, áudio diegético e trilha sonora original.',
+        },
+        Valen: {
+          name: 'Valen',
+          fullName: 'Valentino Bongiorno',
+          role: 'Tech lead',
+          description: 'Tech lead, programação C# (Unity URP), level design e gameplay.',
+        },
+      },
+    },
+    sponsors: {
+      badge: 'Parcerias',
+      titlePre: 'Parceiros ',
+      titleHighlight: 'estratégicos',
+      subtitle:
+        'Unindo forças com instituições e líderes visionários para expandir os limites do entretenimento digital.',
+      viewInfo: 'Info do parceiro',
+      partners: {
+        'UTN FRC': {
+          name: 'UTN FRC',
+          tier: 'Parceiro acadêmico',
+          description:
+            'Universidade Tecnológica Nacional - Faculdade Regional Córdoba. Promovendo a inovação tecnológica e a formação profissional.',
+        },
+        'Lanas Córdoba': {
+          name: 'Lanas Córdoba',
+          tier: 'Parceiro estratégico',
+          description:
+            'Referência na indústria têxtil. Colabora ativamente no crescimento de projetos com forte impacto local.',
+        },
+      },
+    },
+    footer: {
+      founderRole: 'FUNDADOR',
+      emailLabel: 'EMAIL:',
+    },
+    kernelKeeper: {
+      boot: {
+        lines: [
+          'VANGUARD BIOS v4.51 · (C) 1995 Vanguard Mainframes',
+          'Memória base: 640K OK',
+          'Dispositivo USB detectado: KERNEL_KEEPER.SYS',
+          'Descriptografando ambiente…',
+          'Iniciando protocolo de expurgo.',
+        ],
+        skip: 'Pressione qualquer tecla ou clique para pular',
+      },
+      ui: {
+        home: 'ItsMeGames',
+        settingsLabel: 'Opções de exibição',
+        fx: 'CRT',
+        legibleFont: 'Fonte legível',
+        on: 'ON',
+        off: 'OFF',
+        photosensitivity:
+          'Aviso de fotossensibilidade: esta página tem distorções visuais breves. Você pode desativá-las com o botão CRT.',
+        minimize: 'Minimizar',
+        restore: 'Restaurar',
+        close: 'Fechar',
+        taskbarLabel: 'Janelas minimizadas',
+        memLabel: 'MEM',
+        scrollTop: 'Voltar ao topo',
+        artPending: 'ARTE PENDENTE',
+      },
+      hero: {
+        status: 'EM DESENVOLVIMENTO · CAPÍTULO 1 JOGÁVEL',
+        tagline: 'O sistema está podre. Você é o expurgo.',
+        genre: 'Roguelite twin-stick shooter tático · Isométrico e primeira pessoa · PC (Steam)',
+        play: 'Jogar o protótipo',
+        beta: 'Entrar na beta',
+        mobileNotice: 'O protótipo precisa de teclado e mouse. Abra no computador.',
+      },
+      story: {
+        window: 'REGISTRO_RECUPERADO.TXT',
+        title: 'A premissa',
+        lines: [
+          'Um vírus ciberterrorista ameaça derrubar a rede global. O sistema infectado pertence à **Vanguard Mainframes**.',
+          'Como último recurso, um técnico conecta um pendrive de emergência: **o KERNEL Keeper**, um protocolo de expurgo.',
+          'Sua missão começa em uma área de trabalho de 1995. Mas a infecção não vai ficar por lá… e a Vanguard esconde algo.',
+        ],
+      },
+      layer7: {
+        window: 'ÁREA DE TRABALHO · 1995',
+        tag: 'CAPÍTULO 1 // 1995',
+        title: 'A área de trabalho',
+        intro:
+          'O primeiro capítulo é uma área de trabalho dos anos 90 transformada em campo de batalha. Cada zona é a paródia de um programa da época, mostrada do jeito que o software a desenha: janelas, ícones e grades de pixels.',
+        hint: 'Não precisa de clique duplo. Um clique basta.',
+        zones: [
+          {
+            id: 'paint',
+            name: 'Programa de desenho',
+            file: 'DESENHO.EXE',
+            line: 'A tela está viva. E não gosta de visitas.',
+          },
+          {
+            id: 'sheet',
+            name: 'Planilha',
+            file: 'PLANILHA.EXE',
+            line: 'Células, fórmulas e algo se movendo entre as linhas.',
+          },
+          {
+            id: 'sandbox',
+            name: 'Sala de testes de estresse (opcional)',
+            file: 'SANDBOX.EXE',
+            line: 'Um desvio opcional. O chão muda entre as ondas, e a recompensa vale o risco.',
+          },
+          {
+            id: 'mail',
+            name: 'Programa de e-mail',
+            file: 'CORREIO.EXE',
+            line: '9.999 mensagens não lidas. Todas querem te matar.',
+          },
+          {
+            id: 'pinball',
+            name: 'Mesa de pinball',
+            file: 'PINBALL.EXE',
+            line: 'Luzes, bumpers e zero piedade.',
+          },
+          {
+            id: 'explorer',
+            name: 'Explorador de arquivos (refúgio)',
+            file: 'EXPLORADOR.EXE',
+            line: 'Um bunker feito de pastas. Aqui não tem combate: você decide se segue em frente ou extrai.',
+          },
+          {
+            id: 'chat',
+            name: 'Mensageiro instantâneo',
+            file: 'MENSAGEIRO.EXE',
+            line: 'Você tem 99+ mensagens não lidas. Nenhuma é de um humano.',
+          },
+        ],
+        hydra: {
+          name: 'Hydra Browser',
+          file: 'HYDRA.EXE',
+          text: 'Uma massa de janelas de navegador que nunca para de abrir abas.',
+          warning: 'AMEAÇA DETECTADA',
+        },
+      },
+      howToPlay: {
+        window: 'COMO_SE_JOGA.HLP',
+        title: 'Como se joga',
+        items: [
+          {
+            title: 'Combate frenético.',
+            desc: 'Arenas de alta pressão, coberturas destrutíveis e um terreno que joga contra você. A vida nunca se regenera.',
+          },
+          {
+            title: 'Um Glitch por vez.',
+            desc: 'Corrupções que dão um poder enorme, mas cobram seu preço. Sua memória só consegue guardar uma.',
+          },
+          {
+            title: 'Arriscar ou extrair.',
+            desc: 'Antes do chefe, você pode sair com seu progresso ou apostar tudo.',
+          },
+          {
+            title: 'Duas câmeras.',
+            desc: 'Alterne entre isométrica e primeira pessoa a qualquer momento: de cima você vê o sistema, de dentro você vê o código. Em primeira pessoa, a interface passa para o visor CRT do Keeper.',
+          },
+          {
+            title: 'Tech-horror dos anos 90.',
+            desc: '3D facetado de superfícies duras com materiais estilizados, atmosfera escura e uma luz que sai das próprias telas. Monitores CRT, fósforo verde e synthwave original.',
+          },
+        ],
+      },
+      dilemma: {
+        pre: 'Cada Glitch que você absorve te deixa mais poderoso. E mais corrompido.',
+        question: 'Você vai morrer como herói... ou viver o bastante para se tornar o vilão?',
+      },
+      locked: {
+        window: 'UNIDADE D:\\',
+        title: 'PONTO DE RESTAURAÇÃO INDISPONÍVEL',
+        text: 'Você limpou o sistema em 1995. A infecção esperou.',
+        eras: [
+          { year: '1995', label: 'CAPÍTULO 1 · JOGÁVEL', playable: true },
+          { year: '2001', label: 'ACESSO NEGADO' },
+          { year: '2009', label: 'ACESSO NEGADO' },
+          { year: '2021', label: 'ACESSO NEGADO' },
+        ],
+        retry: 'Tentar novamente',
+      },
+      signup: {
+        window: 'CADASTRO.EXE',
+        title: 'Beta fechada',
+        prompt:
+          'Deixe seu e-mail para se inscrever na próxima beta fechada e apoiar o desenvolvimento.',
+        emailLabel: 'Seu e-mail',
+        placeholder: 'usuario@setor.com',
+        submit: '> CADASTRAR USUÁRIO',
+        loading: 'Descriptografando ambiente…',
+        success: 'Usuário cadastrado. Avisaremos quando a beta abrir.',
+        invalid: 'ERRO 0x0E: esse e-mail não é válido. Confira e tente de novo.',
+        error: 'ERRO 0x1F: não foi possível conectar ao servidor. Tente de novo mais tarde.',
+      },
+      feedback: {
+        window: 'FEEDBACK.TXT',
+        title: 'Deixe seu feedback',
+        prompt:
+          'Jogou o protótipo? Conte o que funcionou, o que quebrou ou o que você quer ver. Lemos todas as mensagens.',
+        cta: '> ABRIR FORMULÁRIO',
+      },
+      credits: {
+        window: 'CREDITS.LOG',
+        title: 'Equipe e estúdio',
+        command: '> ler CREDITS.LOG',
+        members: [
+          {
+            name: 'Bruno Aresu Barella',
+            role: 'Produtor executivo, direção criativa, game design, economia, personagens e narrativa.',
+          },
+          {
+            name: 'Maxi Gentili',
+            role: 'Estratégia comercial, marketing e imprensa.',
+          },
+          {
+            name: 'Azul Talavera',
+            role: 'QA lead, design de interfaces (UI/UX diegética) e desenvolvimento web.',
+          },
+          {
+            name: 'Fran Merlini',
+            role: 'QA e tester.',
+          },
+          {
+            name: 'Valen Bongiorno',
+            role: 'Tech lead, programação C# (Unity URP), level design e gameplay.',
+          },
+          {
+            name: 'Lucas Segovia',
+            role: 'Direção de arte, modelagem 3D, animação, shading e iluminação, e arte promocional.',
+          },
+          {
+            name: 'Nico Bugedo',
+            role: 'Design de som, áudio diegético e trilha sonora original.',
+          },
+        ],
+        partnersLabel: 'Parceiros estratégicos',
+        partners: 'UTN FRC · Lanas Córdoba',
+        studio: 'Um jogo da ItsMeGames · Córdoba, Argentina',
+      },
+      footer: {
+        tagline: 'From Players to Creators',
+        location: 'Córdoba, Argentina',
+        contactLabel: 'Contato',
+        followLabel: 'Siga a gente',
+        createdBy: 'Criado por',
+      },
+      bsod: {
+        title: 'KERNEL_KEEPER.SYS',
+        lines: [
+          'KERNEL_KEEPER.SYS parou de responder. Código de parada: 0xC0FFEE.',
+          'Calma, você não quebrou nada. É a equipe da ItsMeGames dando um oi.',
+          'Obrigado por chegar até aqui. Os próximos capítulos ainda estão compilando.',
+        ],
+        dismiss: 'Pressione qualquer tecla para voltar ao sistema _',
+      },
+    },
+    switch: {
+      ariaLabel: 'Seletor de idioma',
+      enTitle: 'Inglês',
+      esTitle: 'Espanhol',
+      ptTitle: 'Português',
+    },
+    notFound: {
+      description:
+        'Você saiu do mapa. O arquivo que você procura foi apagado ou nunca existiu neste setor.',
+      respawn: 'Respawn (Voltar ao início)',
     },
   },
 };

@@ -1,4 +1,4 @@
-export type Language = 'en' | 'es';
+export type Language = 'en' | 'es' | 'pt';
 
 export interface MilestoneTranslation {
   year: string;
@@ -139,16 +139,7 @@ export interface Translations {
       window: string;
       title: string;
       prompt: string;
-      messageLabel: string;
-      messagePlaceholder: string;
-      emailLabel: string;
-      emailPlaceholder: string;
-      submit: string;
-      loading: string;
-      success: string;
-      empty: string;
-      invalidEmail: string;
-      error: string;
+      cta: string;
     };
     credits: {
       window: string;
@@ -172,6 +163,7 @@ export interface Translations {
     ariaLabel: string;
     enTitle: string;
     esTitle: string;
+    ptTitle: string;
   };
   notFound: {
     description: string;
