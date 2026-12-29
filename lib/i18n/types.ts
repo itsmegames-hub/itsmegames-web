@@ -35,6 +35,7 @@ export interface Translations {
     story: string;
     team: string;
     sponsors: string;
+    services: string;
   };
   hero: {
     titleLine1: string;

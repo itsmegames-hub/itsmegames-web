@@ -20,6 +20,7 @@ export default function Navbar() {
     { name: t.navbar.story, href: '/#story' },
     { name: t.navbar.team, href: '/#team' },
     { name: t.navbar.sponsors, href: '/#sponsors' },
+    { name: t.navbar.services, href: '/servicios' },
   ];
 
   useEffect(() => {
@@ -56,7 +57,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex items-center space-x-5 lg:space-x-8">
+        <div className="hidden lg:flex items-center space-x-6 xl:space-x-8">
           {navLinks.map((link) => (
             <a
               key={link.name}
@@ -73,7 +74,7 @@ export default function Navbar() {
         </div>
 
         {/* Mobile Header Right: Switch + Hamburger */}
-        <div className="md:hidden flex items-center space-x-2.5">
+        <div className="lg:hidden flex items-center space-x-2.5">
           <LanguageSwitch compact />
           <button
             onClick={() => setIsOpen(!isOpen)}
@@ -90,7 +91,7 @@ export default function Navbar() {
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="md:hidden absolute top-full left-0 right-0 bg-white/95 border-b border-brand-green/10 py-6 px-4 flex flex-col space-y-4 shadow-xl backdrop-blur-xl"
+          className="lg:hidden absolute top-full left-0 right-0 bg-white/95 border-b border-brand-green/10 py-6 px-4 flex flex-col space-y-4 shadow-xl backdrop-blur-xl"
         >
           {navLinks.map((link) => (
             <a

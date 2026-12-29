@@ -8,6 +8,7 @@ export const translations: Record<Language, Translations> = {
       story: 'Story',
       team: 'Team',
       sponsors: 'Partners',
+      services: 'Services',
     },
     hero: {
       titleLine1: 'FROM PLAYERS',
@@ -379,6 +380,7 @@ export const translations: Record<Language, Translations> = {
       story: 'Historia',
       team: 'Equipo',
       sponsors: 'Socios',
+      services: 'Servicios',
     },
     hero: {
       titleLine1: 'FROM PLAYERS',
@@ -753,6 +755,7 @@ export const translations: Record<Language, Translations> = {
       story: 'História',
       team: 'Equipe',
       sponsors: 'Parceiros',
+      services: 'Serviços',
     },
     hero: {
       titleLine1: 'DE JOGADORES',
