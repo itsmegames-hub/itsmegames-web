@@ -30,7 +30,7 @@ export const milestones: Milestone[] = [
   {
     year: '2026',
     title: 'Primer prototipo jugable',
-    description: 'El Capítulo 1 de The Kernel Keeper ya se puede jugar en el navegador.',
+    description: 'El Capítulo 1 de The Kernel Keeper ya se puede jugar en PC.',
     icon: Joystick,
   },
 ];

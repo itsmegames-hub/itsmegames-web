@@ -37,7 +37,10 @@ export default function KernelKeeperHero() {
               >
                 ▶ {hero.play}
               </a>
-              <p className="kk-touch-only mt-2 text-xs text-[var(--amber)] max-w-[260px] mx-auto">
+              <p className="mt-2 text-xs text-[var(--dim)] max-w-[260px] mx-auto">
+                {hero.accessNote}
+              </p>
+              <p className="kk-touch-only mt-1 text-xs text-[var(--amber)] max-w-[260px] mx-auto">
                 {hero.mobileNotice}
               </p>
             </div>

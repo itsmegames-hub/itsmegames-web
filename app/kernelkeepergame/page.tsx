@@ -20,19 +20,19 @@ const META = {
   en: {
     title: "The Kernel Keeper | It's Me Games",
     description:
-      'The system is rotten. You are the purge. A tactical twin-stick roguelite against an infection that returns in every era of the PC. Play the prototype.',
+      'The system is rotten. You are the purge. A tactical twin-stick roguelite against an infection that returns in every era of the PC. Play the latest build.',
     locale: 'en_US',
   },
   es: {
     title: "The Kernel Keeper | It's Me Games",
     description:
-      'El sistema está podrido. Vos sos la purga. Un roguelite twin-stick táctico contra una infección que vuelve en cada época de la computadora. Jugá el prototipo.',
+      'El sistema está podrido. Vos sos la purga. Un roguelite twin-stick táctico contra una infección que vuelve en cada época de la computadora. Jugá la última build.',
     locale: 'es_AR',
   },
   pt: {
     title: "The Kernel Keeper | It's Me Games",
     description:
-      'O sistema está podre. Você é o expurgo. Um roguelite twin-stick tático contra uma infecção que volta em cada época do computador. Jogue o protótipo.',
+      'O sistema está podre. Você é o expurgo. Um roguelite twin-stick tático contra uma infecção que volta em cada época do computador. Jogue a última build.',
     locale: 'pt_BR',
   },
 };

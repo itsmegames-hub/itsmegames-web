@@ -101,6 +101,7 @@ export interface Translations {
       tagline: string;
       genre: string;
       play: string;
+      accessNote: string;
       beta: string;
       mobileNotice: string;
     };

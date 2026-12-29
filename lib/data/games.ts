@@ -1,5 +1,8 @@
-/** Prototipo jugable (Capítulo 1) de The Kernel Keeper. */
-export const KERNEL_KEEPER_PROTOTYPE_URL = 'https://kernel-keeper-web.vercel.app/';
+/**
+ * Última build de The Kernel Keeper: carpeta de Drive restringida, quien entra pide acceso.
+ */
+export const KERNEL_KEEPER_PROTOTYPE_URL =
+  'https://drive.google.com/drive/folders/14Fm1npdUZdo2C7b1XmIhL-WTKts_m5Ai?usp=drive_link';
 
 export interface Game {
   id: number;

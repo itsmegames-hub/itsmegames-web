@@ -17,7 +17,7 @@ export const translations: Record<Language, Translations> = {
         'Crafting worlds that inspire. We transform our love for gaming into unique interactive experiences.',
       badge: 'Córdoba, Argentina • Indie Studio',
       explore: 'Explore',
-      playPrototype: 'Play the prototype',
+      playPrototype: 'Play the latest build',
     },
     games: {
       badge: 'Idea Lab',
@@ -27,7 +27,7 @@ export const translations: Record<Language, Translations> = {
         "The projects taking shape at the core of It's Me Games. Where code meets raw creativity.",
       statusLabel: 'STATUS',
       viewGame: 'View the game',
-      playPrototype: 'Play the prototype',
+      playPrototype: 'Play the latest build',
       layer8: {
         title: 'THE KERNEL KEEPER',
         status: 'IN DEVELOPMENT',
@@ -59,7 +59,7 @@ export const translations: Record<Language, Translations> = {
         {
           year: '2026',
           title: 'First Playable Prototype',
-          description: 'Chapter 1 of The Kernel Keeper is now playable in the browser.',
+          description: 'Chapter 1 of The Kernel Keeper is now playable on PC.',
         },
       ],
     },
@@ -172,9 +172,10 @@ export const translations: Record<Language, Translations> = {
         status: 'IN DEVELOPMENT · CHAPTER 1 PLAYABLE',
         tagline: 'The system is rotten. You are the purge.',
         genre: 'Tactical twin-stick roguelite shooter · Isometric and first person · PC (Steam)',
-        play: 'Play the prototype',
+        play: 'Play the latest build',
+        accessNote: 'PC download · request access to get it',
         beta: 'Join the beta',
-        mobileNotice: 'The prototype needs a keyboard and mouse. Open it on a computer.',
+        mobileNotice: 'The build is for PC with keyboard and mouse. Download it on a computer.',
       },
       story: {
         window: 'RECOVERED_LOG.TXT',
@@ -301,7 +302,7 @@ export const translations: Record<Language, Translations> = {
         window: 'FEEDBACK.TXT',
         title: 'Leave us feedback',
         prompt:
-          'Played the prototype? Tell us what worked, what broke, or what you want to see. We read every message.',
+          'Played the build? Tell us what worked, what broke, or what you want to see. We read every message.',
         cta: '> OPEN FEEDBACK FORM',
       },
       credits: {
@@ -387,7 +388,7 @@ export const translations: Record<Language, Translations> = {
         'Creando mundos que inspiran. Transformamos nuestra pasión por jugar en experiencias interactivas únicas.',
       badge: 'Córdoba, Argentina • Estudio Indie',
       explore: 'Explorar',
-      playPrototype: 'Jugar el prototipo',
+      playPrototype: 'Jugá la última build',
     },
     games: {
       badge: 'Laboratorio de Ideas',
@@ -397,7 +398,7 @@ export const translations: Record<Language, Translations> = {
         "Los proyectos que están tomando forma en el corazón de It's Me Games. Donde el código se cruza con la creatividad.",
       statusLabel: 'ESTADO',
       viewGame: 'Ver el juego',
-      playPrototype: 'Jugar el prototipo',
+      playPrototype: 'Jugá la última build',
       layer8: {
         title: 'THE KERNEL KEEPER',
         status: 'EN DESARROLLO',
@@ -431,7 +432,7 @@ export const translations: Record<Language, Translations> = {
         {
           year: '2026',
           title: 'Primer prototipo jugable',
-          description: 'El Capítulo 1 de The Kernel Keeper ya se puede jugar en el navegador.',
+          description: 'El Capítulo 1 de The Kernel Keeper ya se puede jugar en PC.',
         },
       ],
     },
@@ -544,9 +545,10 @@ export const translations: Record<Language, Translations> = {
         status: 'EN DESARROLLO · CAPÍTULO 1 JUGABLE',
         tagline: 'El sistema está podrido. Vos sos la purga.',
         genre: 'Roguelite twin-stick shooter táctico · Isométrico y primera persona · PC (Steam)',
-        play: 'Jugar el prototipo',
+        play: 'Jugá la última build',
+        accessNote: 'Descarga para PC · pedí acceso para bajarla',
         beta: 'Anotarme a la beta',
-        mobileNotice: 'El prototipo necesita teclado y mouse. Abrilo desde una compu.',
+        mobileNotice: 'La build es para PC con teclado y mouse. Descargala desde una compu.',
       },
       story: {
         window: 'REGISTRO_RECUPERADO.TXT',
@@ -674,7 +676,7 @@ export const translations: Record<Language, Translations> = {
         window: 'FEEDBACK.TXT',
         title: 'Dejanos tu feedback',
         prompt:
-          '¿Jugaste el prototipo? Contanos qué te gustó, qué falló o qué te gustaría ver. Leemos todos los mensajes.',
+          '¿Jugaste la build? Contanos qué te gustó, qué falló o qué te gustaría ver. Leemos todos los mensajes.',
         cta: '> ABRIR FORMULARIO',
       },
       credits: {
@@ -760,7 +762,7 @@ export const translations: Record<Language, Translations> = {
         'Criando mundos que inspiram. Transformamos nossa paixão por games em experiências interativas únicas.',
       badge: 'Córdoba, Argentina • Estúdio indie',
       explore: 'Explorar',
-      playPrototype: 'Jogar o protótipo',
+      playPrototype: 'Jogue a última build',
     },
     games: {
       badge: 'Laboratório de ideias',
@@ -770,7 +772,7 @@ export const translations: Record<Language, Translations> = {
         "Os projetos que estão tomando forma no coração da It's Me Games. Onde o código encontra a criatividade.",
       statusLabel: 'STATUS',
       viewGame: 'Ver o jogo',
-      playPrototype: 'Jogar o protótipo',
+      playPrototype: 'Jogue a última build',
       layer8: {
         title: 'THE KERNEL KEEPER',
         status: 'EM DESENVOLVIMENTO',
@@ -803,7 +805,7 @@ export const translations: Record<Language, Translations> = {
         {
           year: '2026',
           title: 'Primeiro protótipo jogável',
-          description: 'O Capítulo 1 de The Kernel Keeper já pode ser jogado no navegador.',
+          description: 'O Capítulo 1 de The Kernel Keeper já pode ser jogado no PC.',
         },
       ],
     },
@@ -916,9 +918,10 @@ export const translations: Record<Language, Translations> = {
         status: 'EM DESENVOLVIMENTO · CAPÍTULO 1 JOGÁVEL',
         tagline: 'O sistema está podre. Você é o expurgo.',
         genre: 'Roguelite twin-stick shooter tático · Isométrico e primeira pessoa · PC (Steam)',
-        play: 'Jogar o protótipo',
+        play: 'Jogue a última build',
+        accessNote: 'Download para PC · peça acesso para baixar',
         beta: 'Entrar na beta',
-        mobileNotice: 'O protótipo precisa de teclado e mouse. Abra no computador.',
+        mobileNotice: 'A build é para PC com teclado e mouse. Baixe no computador.',
       },
       story: {
         window: 'REGISTRO_RECUPERADO.TXT',
@@ -1046,7 +1049,7 @@ export const translations: Record<Language, Translations> = {
         window: 'FEEDBACK.TXT',
         title: 'Deixe seu feedback',
         prompt:
-          'Jogou o protótipo? Conte o que funcionou, o que quebrou ou o que você quer ver. Lemos todas as mensagens.',
+          'Jogou a build? Conte o que funcionou, o que quebrou ou o que você quer ver. Lemos todas as mensagens.',
         cta: '> ABRIR FORMULÁRIO',
       },
       credits: {
