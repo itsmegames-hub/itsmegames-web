@@ -225,11 +225,11 @@ export function GameFooter() {
       <div className="max-w-6xl mx-auto px-4 py-10 flex flex-col md:flex-row gap-8 md:items-center justify-between text-sm">
         <div className="flex items-center gap-3">
           <span className="w-10 h-10 rounded-full bg-white p-1.5 flex items-center justify-center shrink-0">
-            <Image src={logoPerro} alt="ItsMeGames" className="w-full h-full object-contain" />
+            <Image src={logoPerro} alt="It's Me Games" className="w-full h-full object-contain" />
           </span>
           <div>
             <p className="kk-display text-2xl text-[var(--ink)] leading-none">
-              ItsMeGames © {new Date().getFullYear()}
+              It&apos;s Me Games © {new Date().getFullYear()}
             </p>
             <p className="text-[var(--dim)]">
               <em>{footer.tagline}</em> · {footer.location}

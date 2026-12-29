@@ -46,17 +46,17 @@ export default function Navbar() {
           <div className="w-12 h-12 bg-white border border-brand-green/20 rounded-full flex items-center justify-center shadow-[0_4px_12px_rgba(24,122,52,0.1)] group-hover:shadow-[0_4px_18px_rgba(24,122,52,0.25)] transition-all duration-300 overflow-hidden p-1.5">
             <Image
               src={logoPerro}
-              alt="ItsMeGames Logo"
+              alt="It's Me Games Logo"
               className="w-full h-full object-contain animate-float"
             />
           </div>
-          <span className="text-xl sm:text-2xl font-bold font-fredoka tracking-wide text-brand-dark group-hover:text-brand-green transition-colors">
-            ItsMeGames
+          <span className="whitespace-nowrap text-base min-[400px]:text-lg sm:text-2xl font-bold font-fredoka tracking-wide text-brand-dark group-hover:text-brand-green transition-colors">
+            It&apos;s Me Games
           </span>
         </Link>
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex items-center space-x-8">
+        <div className="hidden md:flex items-center space-x-5 lg:space-x-8">
           {navLinks.map((link) => (
             <a
               key={link.name}

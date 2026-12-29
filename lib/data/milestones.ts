@@ -12,8 +12,7 @@ export const milestones: Milestone[] = [
   {
     year: '2020',
     title: 'El comienzo',
-    description:
-      'Nace durante la pandemia como un pasatiempo compartido y un canal de streaming.',
+    description: 'Nace durante la pandemia como un pasatiempo compartido y un canal de streaming.',
     icon: Gamepad2,
   },
   {
@@ -25,8 +24,7 @@ export const milestones: Milestone[] = [
   {
     year: '2026',
     title: 'Nace el estudio',
-    description:
-      'ItsMeGames se convierte en un estudio indie y arranca The Kernel Keeper.',
+    description: "It's Me Games se convierte en un estudio indie y arranca The Kernel Keeper.",
     icon: Rocket,
   },
   {

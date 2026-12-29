@@ -24,7 +24,7 @@ export const translations: Record<Language, Translations> = {
       titlePre: 'Games in ',
       titleHighlight: 'Development',
       subtitle:
-        'The projects taking shape at the core of ItsMeGames. Where code meets raw creativity.',
+        "The projects taking shape at the core of It's Me Games. Where code meets raw creativity.",
       statusLabel: 'STATUS',
       viewGame: 'View the game',
       playPrototype: 'Play the prototype',
@@ -54,7 +54,7 @@ export const translations: Record<Language, Translations> = {
         {
           year: '2026',
           title: 'The Studio Is Born',
-          description: 'ItsMeGames becomes an indie studio and starts The Kernel Keeper.',
+          description: "It's Me Games becomes an indie studio and starts The Kernel Keeper.",
         },
         {
           year: '2026',
@@ -152,7 +152,7 @@ export const translations: Record<Language, Translations> = {
         skip: 'Press any key or click to skip',
       },
       ui: {
-        home: 'ItsMeGames',
+        home: "It's Me Games",
         settingsLabel: 'Display options',
         fx: 'CRT',
         legibleFont: 'Readable font',
@@ -340,7 +340,7 @@ export const translations: Record<Language, Translations> = {
         ],
         partnersLabel: 'Strategic partners',
         partners: 'UTN FRC · Lanas Córdoba',
-        studio: 'A game by ItsMeGames · Córdoba, Argentina',
+        studio: "A game by It's Me Games · Córdoba, Argentina",
       },
       footer: {
         tagline: 'From Players to Creators',
@@ -353,7 +353,7 @@ export const translations: Record<Language, Translations> = {
         title: 'KERNEL_KEEPER.SYS',
         lines: [
           'KERNEL_KEEPER.SYS stopped responding. Stop code: 0xC0FFEE.',
-          "Relax, you didn't break anything. This is the ItsMeGames team saying hi.",
+          "Relax, you didn't break anything. This is the It's Me Games team saying hi.",
           'Thanks for digging this deep. The next chapters are still compiling.',
         ],
         dismiss: 'Press any key to return to the system _',
@@ -394,7 +394,7 @@ export const translations: Record<Language, Translations> = {
       titlePre: 'Juegos en ',
       titleHighlight: 'Desarrollo',
       subtitle:
-        'Los proyectos que están tomando forma en el corazón de ItsMeGames. Donde el código se cruza con la creatividad.',
+        "Los proyectos que están tomando forma en el corazón de It's Me Games. Donde el código se cruza con la creatividad.",
       statusLabel: 'ESTADO',
       viewGame: 'Ver el juego',
       playPrototype: 'Jugar el prototipo',
@@ -425,7 +425,8 @@ export const translations: Record<Language, Translations> = {
         {
           year: '2026',
           title: 'Nace el estudio',
-          description: 'ItsMeGames se convierte en un estudio indie y arranca The Kernel Keeper.',
+          description:
+            "It's Me Games se convierte en un estudio indie y arranca The Kernel Keeper.",
         },
         {
           year: '2026',
@@ -523,7 +524,7 @@ export const translations: Record<Language, Translations> = {
         skip: 'Presioná una tecla o hacé clic para saltear',
       },
       ui: {
-        home: 'ItsMeGames',
+        home: "It's Me Games",
         settingsLabel: 'Opciones de pantalla',
         fx: 'CRT',
         legibleFont: 'Fuente legible',
@@ -712,7 +713,7 @@ export const translations: Record<Language, Translations> = {
         ],
         partnersLabel: 'Socios estratégicos',
         partners: 'UTN FRC · Lanas Córdoba',
-        studio: 'Un juego de ItsMeGames · Córdoba, Argentina',
+        studio: "Un juego de It's Me Games · Córdoba, Argentina",
       },
       footer: {
         tagline: 'From Players to Creators',
@@ -725,7 +726,7 @@ export const translations: Record<Language, Translations> = {
         title: 'KERNEL_KEEPER.SYS',
         lines: [
           'KERNEL_KEEPER.SYS dejó de responder. Código de detención: 0xC0FFEE.',
-          'Tranquilo: no rompiste nada. Es el equipo de ItsMeGames saludándote.',
+          "Tranquilo: no rompiste nada. Es el equipo de It's Me Games saludándote.",
           'Gracias por bajar hasta acá. Los próximos capítulos todavía se están compilando.',
         ],
         dismiss: 'Presioná cualquier tecla para volver al sistema _',
@@ -766,7 +767,7 @@ export const translations: Record<Language, Translations> = {
       titlePre: 'Jogos em ',
       titleHighlight: 'desenvolvimento',
       subtitle:
-        'Os projetos que estão tomando forma no coração da ItsMeGames. Onde o código encontra a criatividade.',
+        "Os projetos que estão tomando forma no coração da It's Me Games. Onde o código encontra a criatividade.",
       statusLabel: 'STATUS',
       viewGame: 'Ver o jogo',
       playPrototype: 'Jogar o protótipo',
@@ -797,7 +798,7 @@ export const translations: Record<Language, Translations> = {
         {
           year: '2026',
           title: 'Nasce o estúdio',
-          description: 'A ItsMeGames vira um estúdio indie e começa The Kernel Keeper.',
+          description: "A It's Me Games vira um estúdio indie e começa The Kernel Keeper.",
         },
         {
           year: '2026',
@@ -895,7 +896,7 @@ export const translations: Record<Language, Translations> = {
         skip: 'Pressione qualquer tecla ou clique para pular',
       },
       ui: {
-        home: 'ItsMeGames',
+        home: "It's Me Games",
         settingsLabel: 'Opções de exibição',
         fx: 'CRT',
         legibleFont: 'Fonte legível',
@@ -1084,7 +1085,7 @@ export const translations: Record<Language, Translations> = {
         ],
         partnersLabel: 'Parceiros estratégicos',
         partners: 'UTN FRC · Lanas Córdoba',
-        studio: 'Um jogo da ItsMeGames · Córdoba, Argentina',
+        studio: "Um jogo da It's Me Games · Córdoba, Argentina",
       },
       footer: {
         tagline: 'From Players to Creators',
@@ -1097,7 +1098,7 @@ export const translations: Record<Language, Translations> = {
         title: 'KERNEL_KEEPER.SYS',
         lines: [
           'KERNEL_KEEPER.SYS parou de responder. Código de parada: 0xC0FFEE.',
-          'Calma, você não quebrou nada. É a equipe da ItsMeGames dando um oi.',
+          "Calma, você não quebrou nada. É a equipe da It's Me Games dando um oi.",
           'Obrigado por chegar até aqui. Os próximos capítulos ainda estão compilando.',
         ],
         dismiss: 'Pressione qualquer tecla para voltar ao sistema _',

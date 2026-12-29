@@ -38,7 +38,7 @@ export default function Footer() {
               <Image src={logoPerro} alt="Mascot Logo" className="w-full h-full object-contain" />
             </div>
             <span className="font-fredoka font-bold text-brand-green tracking-wide text-lg">
-              ItsMeGames
+              It&apos;s Me Games
             </span>
             <span className="font-satoshi text-gray-500 text-sm">© {currentYear}</span>
           </motion.div>

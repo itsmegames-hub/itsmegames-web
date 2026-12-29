@@ -50,9 +50,9 @@ const vt323 = VT323({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.itsmegames.com/'),
-  title: 'ItsMeGames | From Players to Creators',
+  title: "It's Me Games | From Players to Creators",
   description:
-    'ItsMeGames is an indie studio from Córdoba, Argentina. Meet The Kernel Keeper, our twin-stick roguelite in development, and the team building it.',
+    "It's Me Games is an indie studio from Córdoba, Argentina. Meet The Kernel Keeper, our twin-stick roguelite in development, and the team building it.",
   alternates: {
     canonical: '/',
   },
@@ -63,14 +63,14 @@ export const metadata: Metadata = {
     type: 'website',
     url: '/',
     locale: 'en_US',
-    siteName: 'ItsMeGames',
-    title: 'ItsMeGames | From Players to Creators',
+    siteName: "It's Me Games",
+    title: "It's Me Games | From Players to Creators",
     description:
-      'ItsMeGames is an indie studio from Córdoba, Argentina. Meet The Kernel Keeper, our twin-stick roguelite in development, and the team building it.',
+      "It's Me Games is an indie studio from Córdoba, Argentina. Meet The Kernel Keeper, our twin-stick roguelite in development, and the team building it.",
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ItsMeGames | From Players to Creators',
+    title: "It's Me Games | From Players to Creators",
     description:
       'An indie studio from Córdoba, Argentina. Meet The Kernel Keeper and the team building it.',
   },

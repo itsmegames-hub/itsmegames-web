@@ -25,7 +25,7 @@ function useTypewriter(text: string, start: boolean, speed = 35) {
       setCount(text.length);
       return;
     }
-     
+
     setCount(0);
     const id = setInterval(() => {
       setCount((n) => {
@@ -122,7 +122,7 @@ function GameCard({ game, index }: GameCardProps) {
           {/* Marco inferior: logo y LED */}
           <div className="flex items-center justify-between px-1 pt-2">
             <span className="font-fredoka text-[10px] font-bold tracking-wider text-brand-green/70 uppercase">
-              ItsMeGames
+              It&apos;s Me Games
             </span>
             <span className="w-2 h-2 rounded-full bg-brand-green shadow-[0_0_6px_rgba(24,122,52,0.8)]" />
           </div>

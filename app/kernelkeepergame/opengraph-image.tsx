@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og';
 
-export const alt = 'The Kernel Keeper — ItsMeGames';
+export const alt = "The Kernel Keeper — It's Me Games";
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -52,7 +52,7 @@ export default function OpengraphImage() {
           alignSelf: 'flex-start',
         }}
       >
-        ▶ ItsMeGames · Córdoba, Argentina
+        ▶ It&apos;s Me Games · Córdoba, Argentina
       </div>
     </div>,
     size,
