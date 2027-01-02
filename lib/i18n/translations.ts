@@ -173,7 +173,7 @@ export const translations: Record<Language, Translations> = {
         status: 'IN DEVELOPMENT · CHAPTER 1 PLAYABLE',
         tagline: 'The system is rotten. You are the purge.',
         genre:
-          'Tactical twin-stick roguelite shooter · Isometric and first person · Solo or local co-op · PC (Steam)',
+          'Tactical twin-stick roguelite shooter · Isometric and first person · 1 to 4 players · PC (Steam)',
         play: 'Play the latest build',
         accessNote: 'PC download · request access to get it',
         beta: 'Join the beta',
@@ -268,12 +268,38 @@ export const translations: Record<Language, Translations> = {
             desc: "In single-player, switch from isometric to first person anytime: from above you see the system, from inside you see the code. In first person, the interface moves into the Keeper's CRT visor.",
           },
           {
-            title: 'Two Keepers.',
-            desc: 'Local co-op on the same screen. Player two is KEEPER.BAK, the backup copy. There is no friendly fire, and if one goes down, the other can bring them back.',
+            title: 'Up to four Keepers.',
+            desc: 'Local co-op on the same screen: two players in Story, up to four in the other modes. There is no friendly fire, and if one goes down, another can bring them back.',
           },
           {
             title: '90s tech-horror.',
-            desc: 'Faceted hard-surface 3D with stylized materials, a dark atmosphere and light that comes from the screens themselves. CRT monitors, green phosphor and original synthwave.',
+            desc: 'Faceted hard-surface 3D with stylized materials, a dark atmosphere and light that comes from the screens themselves. CRT monitors, green phosphor and original synthwave that rises with the fight.',
+          },
+        ],
+      },
+      modes: {
+        window: 'NEW_GAME.EXE',
+        title: 'Game modes',
+        items: [
+          {
+            name: 'STORY',
+            players: '1-2 players',
+            desc: 'The full run, with its characters, your upgrades and hidden logs about what Vanguard is hiding.',
+          },
+          {
+            name: 'ARCADE',
+            players: '1-4 players',
+            desc: 'The whole run without the story: straight into the fight, with a clean screen.',
+          },
+          {
+            name: 'ARENA',
+            players: '1-4 players',
+            desc: 'Endless waves in the stress test room. Hold out as long as you can and beat your record.',
+          },
+          {
+            name: 'INSERT SEED',
+            players: '1-4 players',
+            desc: 'Type in six numbers and play the same floors as someone else.',
           },
         ],
       },
@@ -283,7 +309,7 @@ export const translations: Record<Language, Translations> = {
         items: [
           { id: 'hub', caption: "The Keeper's shelter, before going in" },
           { id: 'firstPerson', caption: 'First person: the interface moves into the visor' },
-          { id: 'paint', caption: 'The drawing program, wave three' },
+          { id: 'coop', caption: 'Four Keepers in the drawing program' },
           { id: 'pinball', caption: 'Purging the pinball table' },
         ],
       },
@@ -563,7 +589,7 @@ export const translations: Record<Language, Translations> = {
         status: 'EN DESARROLLO · CAPÍTULO 1 JUGABLE',
         tagline: 'El sistema está podrido. Vos sos la purga.',
         genre:
-          'Roguelite twin-stick shooter táctico · Isométrico y primera persona · Solo o de a dos · PC (Steam)',
+          'Roguelite twin-stick shooter táctico · Isométrico y primera persona · 1 a 4 jugadores · PC (Steam)',
         play: 'Jugá la última build',
         accessNote: 'Descarga para PC · pedí acceso para bajarla',
         beta: 'Anotarme a la beta',
@@ -658,12 +684,38 @@ export const translations: Record<Language, Translations> = {
             desc: 'En un jugador, pasá de isométrico a primera persona cuando quieras: arriba ves el sistema, adentro ves el código. En primera persona, la interfaz pasa al visor CRT del Keeper.',
           },
           {
-            title: 'De a dos.',
-            desc: 'Cooperativo local en la misma pantalla. El segundo jugador es KEEPER.BAK, la copia de respaldo. No hay fuego amigo, y si uno cae, el otro lo puede levantar.',
+            title: 'Hasta cuatro Keepers.',
+            desc: 'Cooperativo local en la misma pantalla: de a dos en Historia y hasta cuatro en los demás modos. No hay fuego amigo, y si uno cae, otro lo puede levantar.',
           },
           {
             title: 'Tech-horror noventero.',
-            desc: '3D facetado de superficies duras con materiales estilizados, atmósfera oscura y luz que sale de las propias pantallas. Monitores CRT, fósforo verde y synthwave original.',
+            desc: '3D facetado de superficies duras con materiales estilizados, atmósfera oscura y luz que sale de las propias pantallas. Monitores CRT, fósforo verde y synthwave original que sube con la pelea.',
+          },
+        ],
+      },
+      modes: {
+        window: 'NUEVA_PARTIDA.EXE',
+        title: 'Modos de juego',
+        items: [
+          {
+            name: 'HISTORIA',
+            players: '1-2 jugadores',
+            desc: 'La partida completa, con sus personajes, tus mejoras y registros escondidos sobre lo que Vanguard oculta.',
+          },
+          {
+            name: 'ARCADE',
+            players: '1-4 jugadores',
+            desc: 'Toda la partida sin la historia: directo a pelear y con la pantalla limpia.',
+          },
+          {
+            name: 'ARENA',
+            players: '1-4 jugadores',
+            desc: 'Oleadas sin fin en la sala de pruebas de estrés. Aguantá todo lo que puedas y superá tu récord.',
+          },
+          {
+            name: 'INSERTAR SEMILLA',
+            players: '1-4 jugadores',
+            desc: 'Escribís seis números y jugás los mismos pisos que otra persona.',
           },
         ],
       },
@@ -673,7 +725,7 @@ export const translations: Record<Language, Translations> = {
         items: [
           { id: 'hub', caption: 'El refugio del Keeper, antes de entrar' },
           { id: 'firstPerson', caption: 'Primera persona: la interfaz pasa al visor' },
-          { id: 'paint', caption: 'El programa de dibujo, tercera oleada' },
+          { id: 'coop', caption: 'Cuatro Keepers en el programa de dibujo' },
           { id: 'pinball', caption: 'Purgando la mesa de pinball' },
         ],
       },
@@ -953,7 +1005,7 @@ export const translations: Record<Language, Translations> = {
         status: 'EM DESENVOLVIMENTO · CAPÍTULO 1 JOGÁVEL',
         tagline: 'O sistema está podre. Você é o expurgo.',
         genre:
-          'Roguelite twin-stick shooter tático · Isométrico e primeira pessoa · Solo ou em dupla · PC (Steam)',
+          'Roguelite twin-stick shooter tático · Isométrico e primeira pessoa · 1 a 4 jogadores · PC (Steam)',
         play: 'Jogue a última build',
         accessNote: 'Download para PC · peça acesso para baixar',
         beta: 'Entrar na beta',
@@ -1047,12 +1099,38 @@ export const translations: Record<Language, Translations> = {
             desc: 'No modo solo, alterne entre isométrica e primeira pessoa a qualquer momento: de cima você vê o sistema, de dentro você vê o código. Em primeira pessoa, a interface passa para o visor CRT do Keeper.',
           },
           {
-            title: 'Em dupla.',
-            desc: 'Cooperativo local na mesma tela. O segundo jogador é o KEEPER.BAK, a cópia de backup. Não há fogo amigo e, se um cair, o outro pode levantá-lo.',
+            title: 'Até quatro Keepers.',
+            desc: 'Cooperativo local na mesma tela: em dupla na História e até quatro nos outros modos. Não há fogo amigo e, se um cair, outro pode levantá-lo.',
           },
           {
             title: 'Tech-horror dos anos 90.',
-            desc: '3D facetado de superfícies duras com materiais estilizados, atmosfera escura e uma luz que sai das próprias telas. Monitores CRT, fósforo verde e synthwave original.',
+            desc: '3D facetado de superfícies duras com materiais estilizados, atmosfera escura e uma luz que sai das próprias telas. Monitores CRT, fósforo verde e synthwave original que cresce com a luta.',
+          },
+        ],
+      },
+      modes: {
+        window: 'NOVO_JOGO.EXE',
+        title: 'Modos de jogo',
+        items: [
+          {
+            name: 'HISTÓRIA',
+            players: '1-2 jogadores',
+            desc: 'A partida completa, com seus personagens, suas melhorias e registros escondidos sobre o que a Vanguard esconde.',
+          },
+          {
+            name: 'ARCADE',
+            players: '1-4 jogadores',
+            desc: 'A partida inteira sem a história: direto para a luta e com a tela limpa.',
+          },
+          {
+            name: 'ARENA',
+            players: '1-4 jogadores',
+            desc: 'Ondas sem fim na sala de testes de estresse. Aguente o quanto puder e supere seu recorde.',
+          },
+          {
+            name: 'INSERIR SEMENTE',
+            players: '1-4 jogadores',
+            desc: 'Digite seis números e jogue os mesmos andares que outra pessoa.',
           },
         ],
       },
@@ -1062,7 +1140,7 @@ export const translations: Record<Language, Translations> = {
         items: [
           { id: 'hub', caption: 'O refúgio do Keeper, antes de entrar' },
           { id: 'firstPerson', caption: 'Primeira pessoa: a interface passa para o visor' },
-          { id: 'paint', caption: 'O programa de desenho, terceira onda' },
+          { id: 'coop', caption: 'Quatro Keepers no programa de desenho' },
           { id: 'pinball', caption: 'Limpando a mesa de pinball' },
         ],
       },

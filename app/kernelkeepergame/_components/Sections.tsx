@@ -105,13 +105,37 @@ export function HowToPlay() {
   );
 }
 
+/* ---------- Modos de juego ---------- */
+
+export function GameModes() {
+  const { t } = useLanguage();
+  const modes = t.kernelKeeper.modes;
+
+  return (
+    <Window id="modes" title={modes.window} icon={<UsbIcon className="w-4 h-4" />}>
+      <h2 className="text-5xl text-[#111] mb-5">{modes.title}</h2>
+      <ul className="kk-terminal p-4 sm:p-6 space-y-3">
+        {modes.items.map((mode) => (
+          <li key={mode.name} className="border border-[var(--ram)]/60 px-4 py-3">
+            <div className="flex flex-wrap items-baseline justify-between gap-x-4">
+              <h3 className="kk-display text-2xl text-[var(--ram)]">{mode.name}</h3>
+              <span className="text-xs text-[var(--dim)]">{mode.players}</span>
+            </div>
+            <p className="mt-1 text-sm text-[var(--ink)]">{mode.desc}</p>
+          </li>
+        ))}
+      </ul>
+    </Window>
+  );
+}
+
 /* ---------- Capturas del juego ---------- */
 
 /** Capturas reales del juego (02/01/2027), sin retocar. */
 const SCREENSHOTS: Record<string, string> = {
   hub: '/kernelkeeper/screens/hub.jpg',
   firstPerson: '/kernelkeeper/screens/first-person.jpg',
-  paint: '/kernelkeeper/screens/paint-2.jpg',
+  coop: '/kernelkeeper/screens/four-keepers.jpg',
   pinball: '/kernelkeeper/screens/pinball-2.jpg',
 };
 

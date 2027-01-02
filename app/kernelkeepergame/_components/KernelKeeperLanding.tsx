@@ -8,6 +8,7 @@ import {
   Credits,
   Dilemma,
   GameFooter,
+  GameModes,
   HowToPlay,
   LockedDrive,
   Screenshots,
@@ -81,6 +82,7 @@ export default function KernelKeeperLanding({ fontClassName }: { fontClassName: 
           <Story />
           <Layer7 />
           <HowToPlay />
+          <GameModes />
           <Screenshots />
           <Dilemma />
           <LockedDrive onRetry={() => setBsodOpen(true)} />
