@@ -117,6 +117,7 @@ export interface Translations {
       hydra: { name: string; file: string; text: string; warning: string };
     };
     howToPlay: { window: string; title: string; items: { title: string; desc: string }[] };
+    screenshots: { window: string; title: string; items: { id: string; caption: string }[] };
     dilemma: { pre: string; question: string };
     locked: {
       window: string;

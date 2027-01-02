@@ -11,10 +11,16 @@ import {
   MonitorDot,
   SwitchCamera,
   Twitch,
+  Users,
   Zap,
 } from 'lucide-react';
 import RichText from '@/app/kernelkeepergame/_components/RichText';
-import { DocIcon, LockedDriveIcon, UsbIcon } from '@/app/kernelkeepergame/_components/PixelIcons';
+import {
+  DocIcon,
+  LockedDriveIcon,
+  PaintIcon,
+  UsbIcon,
+} from '@/app/kernelkeepergame/_components/PixelIcons';
 import { Window } from '@/app/kernelkeepergame/_components/Window';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 import logoPerro from '@/public/brand/logo-perro.png';
@@ -52,8 +58,15 @@ export function Story() {
 
 /* ---------- Cómo se juega ---------- */
 
-const FEATURE_ICONS = [Crosshair, Zap, DoorOpen, SwitchCamera, MonitorDot];
-const FEATURE_COLORS = ['var(--danger)', 'var(--cyan)', 'var(--rom)', 'var(--amber)', 'var(--ram)'];
+const FEATURE_ICONS = [Crosshair, Zap, DoorOpen, SwitchCamera, Users, MonitorDot];
+const FEATURE_COLORS = [
+  'var(--danger)',
+  'var(--cyan)',
+  'var(--rom)',
+  'var(--amber)',
+  'var(--rom)',
+  'var(--ram)',
+];
 
 export function HowToPlay() {
   const { t } = useLanguage();
@@ -85,6 +98,48 @@ export function HowToPlay() {
                 <p className="text-sm text-[var(--ink)]">{item.desc}</p>
               </div>
             </div>
+          );
+        })}
+      </div>
+    </Window>
+  );
+}
+
+/* ---------- Capturas del juego ---------- */
+
+/** Capturas reales del juego (02/01/2027), sin retocar. */
+const SCREENSHOTS: Record<string, string> = {
+  hub: '/kernelkeeper/screens/hub.jpg',
+  firstPerson: '/kernelkeeper/screens/first-person.jpg',
+  paint: '/kernelkeeper/screens/paint-2.jpg',
+  pinball: '/kernelkeeper/screens/pinball-2.jpg',
+};
+
+export function Screenshots() {
+  const { t } = useLanguage();
+  const shots = t.kernelKeeper.screenshots;
+
+  return (
+    <Window id="screenshots" title={shots.window} icon={<PaintIcon className="w-4 h-4" />}>
+      <h2 className="text-5xl text-[#111] mb-5">{shots.title}</h2>
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        {shots.items.map((shot) => {
+          const src = SCREENSHOTS[shot.id];
+          if (!src) return null;
+          return (
+            <figure key={shot.id}>
+              <a href={src} target="_blank" rel="noopener noreferrer" className="block">
+                <Image
+                  src={src}
+                  alt={`${shot.caption} · The Kernel Keeper`}
+                  width={1600}
+                  height={900}
+                  sizes="(min-width: 640px) 34rem, 100vw"
+                  className="w-full aspect-video object-cover border border-[#7b7f83]"
+                />
+              </a>
+              <figcaption className="mt-1.5 text-sm text-[#222]">{shot.caption}</figcaption>
+            </figure>
           );
         })}
       </div>

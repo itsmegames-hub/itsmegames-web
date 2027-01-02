@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { KERNEL_KEEPER_PROTOTYPE_URL } from '@/lib/data/games';
 import { useLanguage } from '@/lib/i18n/LanguageContext';
 
@@ -16,10 +17,16 @@ export default function KernelKeeperHero() {
             {hero.status}
           </p>
 
-          <h1 className="kk-chroma text-[var(--ink)] text-[clamp(3.5rem,14vw,10rem)] leading-[0.85] uppercase mb-6">
-            The Kernel
-            <br />
-            <span className="kk-phosphor">Keeper</span>
+          <h1 className="mb-8 w-full max-w-[640px]">
+            <Image
+              src="/kernelkeeper/logo.png"
+              alt="The Kernel Keeper"
+              width={1552}
+              height={828}
+              priority
+              sizes="(min-width: 704px) 640px, 92vw"
+              className="w-full h-auto"
+            />
           </h1>
 
           <p className="kk-display text-2xl sm:text-3xl text-[var(--danger)] mb-3">

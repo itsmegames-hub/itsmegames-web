@@ -10,6 +10,7 @@ import {
   GameFooter,
   HowToPlay,
   LockedDrive,
+  Screenshots,
   Story,
 } from '@/app/kernelkeepergame/_components/Sections';
 import FeedbackLink from '@/app/kernelkeepergame/_components/FeedbackLink';
@@ -80,6 +81,7 @@ export default function KernelKeeperLanding({ fontClassName }: { fontClassName: 
           <Story />
           <Layer7 />
           <HowToPlay />
+          <Screenshots />
           <Dilemma />
           <LockedDrive onRetry={() => setBsodOpen(true)} />
           <SignupForm />

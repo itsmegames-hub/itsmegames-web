@@ -172,11 +172,13 @@ export const translations: Record<Language, Translations> = {
       hero: {
         status: 'IN DEVELOPMENT · CHAPTER 1 PLAYABLE',
         tagline: 'The system is rotten. You are the purge.',
-        genre: 'Tactical twin-stick roguelite shooter · Isometric and first person · PC (Steam)',
+        genre:
+          'Tactical twin-stick roguelite shooter · Isometric and first person · Solo or local co-op · PC (Steam)',
         play: 'Play the latest build',
         accessNote: 'PC download · request access to get it',
         beta: 'Join the beta',
-        mobileNotice: 'The build is for PC with keyboard and mouse. Download it on a computer.',
+        mobileNotice:
+          'The build is for PC, with keyboard and mouse or a controller. Download it on a computer.',
       },
       story: {
         window: 'RECOVERED_LOG.TXT',
@@ -251,11 +253,11 @@ export const translations: Record<Language, Translations> = {
         items: [
           {
             title: 'Frantic combat.',
-            desc: 'High-pressure arenas, breakable cover and terrain that fights against you. Health never regenerates.',
+            desc: 'Dash straight through danger and send projectiles back with the Data-Blade. Breakable cover, terrain that fights against you, and health that never regenerates.',
           },
           {
             title: 'One Glitch at a time.',
-            desc: 'Corruptions that grant massive power at a price. Your memory can only hold one.',
+            desc: 'Corruptions that grant massive power at a price: double damage, but no invulnerability on your Dash. Your memory can only hold one.',
           },
           {
             title: 'Risk it or extract.',
@@ -263,12 +265,26 @@ export const translations: Record<Language, Translations> = {
           },
           {
             title: 'Two cameras.',
-            desc: "Switch from isometric to first person anytime: from above you see the system, from inside you see the code. In first person, the interface moves into the Keeper's CRT visor.",
+            desc: "In single-player, switch from isometric to first person anytime: from above you see the system, from inside you see the code. In first person, the interface moves into the Keeper's CRT visor.",
+          },
+          {
+            title: 'Two Keepers.',
+            desc: 'Local co-op on the same screen. Player two is KEEPER.BAK, the backup copy. There is no friendly fire, and if one goes down, the other can bring them back.',
           },
           {
             title: '90s tech-horror.',
             desc: 'Faceted hard-surface 3D with stylized materials, a dark atmosphere and light that comes from the screens themselves. CRT monitors, green phosphor and original synthwave.',
           },
+        ],
+      },
+      screenshots: {
+        window: 'SCREENSHOTS.BMP',
+        title: 'Screenshots',
+        items: [
+          { id: 'hub', caption: "The Keeper's shelter, before going in" },
+          { id: 'firstPerson', caption: 'First person: the interface moves into the visor' },
+          { id: 'paint', caption: 'The drawing program, wave three' },
+          { id: 'pinball', caption: 'Purging the pinball table' },
         ],
       },
       dilemma: {
@@ -546,11 +562,13 @@ export const translations: Record<Language, Translations> = {
       hero: {
         status: 'EN DESARROLLO · CAPÍTULO 1 JUGABLE',
         tagline: 'El sistema está podrido. Vos sos la purga.',
-        genre: 'Roguelite twin-stick shooter táctico · Isométrico y primera persona · PC (Steam)',
+        genre:
+          'Roguelite twin-stick shooter táctico · Isométrico y primera persona · Solo o de a dos · PC (Steam)',
         play: 'Jugá la última build',
         accessNote: 'Descarga para PC · pedí acceso para bajarla',
         beta: 'Anotarme a la beta',
-        mobileNotice: 'La build es para PC con teclado y mouse. Descargala desde una compu.',
+        mobileNotice:
+          'La build es para PC, con teclado y mouse o joystick. Descargala desde una compu.',
       },
       story: {
         window: 'REGISTRO_RECUPERADO.TXT',
@@ -625,11 +643,11 @@ export const translations: Record<Language, Translations> = {
         items: [
           {
             title: 'Combate frenético.',
-            desc: 'Arenas de presión máxima, coberturas que se rompen y un terreno que juega en tu contra. La salud no se regenera.',
+            desc: 'Atravesá el peligro con el Dash y devolvé los proyectiles con la Data-Blade. Coberturas que se rompen, un terreno que juega en tu contra y una salud que no se regenera.',
           },
           {
             title: 'Un solo Glitch a la vez.',
-            desc: 'Corrupciones que te dan un poder enorme a cambio de un precio. Tu memoria solo soporta una.',
+            desc: 'Corrupciones que te dan un poder enorme a cambio de un precio: el doble de daño, pero sin invulnerabilidad en el Dash. Tu memoria solo soporta una.',
           },
           {
             title: 'Arriesgá o extraé.',
@@ -637,12 +655,26 @@ export const translations: Record<Language, Translations> = {
           },
           {
             title: 'Dos cámaras.',
-            desc: 'Pasá de isométrico a primera persona cuando quieras: arriba ves el sistema, adentro ves el código. En primera persona, la interfaz pasa al visor CRT del Keeper.',
+            desc: 'En un jugador, pasá de isométrico a primera persona cuando quieras: arriba ves el sistema, adentro ves el código. En primera persona, la interfaz pasa al visor CRT del Keeper.',
+          },
+          {
+            title: 'De a dos.',
+            desc: 'Cooperativo local en la misma pantalla. El segundo jugador es KEEPER.BAK, la copia de respaldo. No hay fuego amigo, y si uno cae, el otro lo puede levantar.',
           },
           {
             title: 'Tech-horror noventero.',
             desc: '3D facetado de superficies duras con materiales estilizados, atmósfera oscura y luz que sale de las propias pantallas. Monitores CRT, fósforo verde y synthwave original.',
           },
+        ],
+      },
+      screenshots: {
+        window: 'CAPTURAS.BMP',
+        title: 'Capturas',
+        items: [
+          { id: 'hub', caption: 'El refugio del Keeper, antes de entrar' },
+          { id: 'firstPerson', caption: 'Primera persona: la interfaz pasa al visor' },
+          { id: 'paint', caption: 'El programa de dibujo, tercera oleada' },
+          { id: 'pinball', caption: 'Purgando la mesa de pinball' },
         ],
       },
       dilemma: {
@@ -920,11 +952,12 @@ export const translations: Record<Language, Translations> = {
       hero: {
         status: 'EM DESENVOLVIMENTO · CAPÍTULO 1 JOGÁVEL',
         tagline: 'O sistema está podre. Você é o expurgo.',
-        genre: 'Roguelite twin-stick shooter tático · Isométrico e primeira pessoa · PC (Steam)',
+        genre:
+          'Roguelite twin-stick shooter tático · Isométrico e primeira pessoa · Solo ou em dupla · PC (Steam)',
         play: 'Jogue a última build',
         accessNote: 'Download para PC · peça acesso para baixar',
         beta: 'Entrar na beta',
-        mobileNotice: 'A build é para PC com teclado e mouse. Baixe no computador.',
+        mobileNotice: 'A build é para PC, com teclado e mouse ou controle. Baixe no computador.',
       },
       story: {
         window: 'REGISTRO_RECUPERADO.TXT',
@@ -999,11 +1032,11 @@ export const translations: Record<Language, Translations> = {
         items: [
           {
             title: 'Combate frenético.',
-            desc: 'Arenas de alta pressão, coberturas destrutíveis e um terreno que joga contra você. A vida nunca se regenera.',
+            desc: 'Atravesse o perigo com o Dash e devolva os projéteis com a Data-Blade. Coberturas destrutíveis, um terreno que joga contra você e uma vida que nunca se regenera.',
           },
           {
             title: 'Um Glitch por vez.',
-            desc: 'Corrupções que dão um poder enorme, mas cobram seu preço. Sua memória só consegue guardar uma.',
+            desc: 'Corrupções que dão um poder enorme, mas cobram seu preço: o dobro de dano, mas sem invulnerabilidade no Dash. Sua memória só consegue guardar uma.',
           },
           {
             title: 'Arriscar ou extrair.',
@@ -1011,12 +1044,26 @@ export const translations: Record<Language, Translations> = {
           },
           {
             title: 'Duas câmeras.',
-            desc: 'Alterne entre isométrica e primeira pessoa a qualquer momento: de cima você vê o sistema, de dentro você vê o código. Em primeira pessoa, a interface passa para o visor CRT do Keeper.',
+            desc: 'No modo solo, alterne entre isométrica e primeira pessoa a qualquer momento: de cima você vê o sistema, de dentro você vê o código. Em primeira pessoa, a interface passa para o visor CRT do Keeper.',
+          },
+          {
+            title: 'Em dupla.',
+            desc: 'Cooperativo local na mesma tela. O segundo jogador é o KEEPER.BAK, a cópia de backup. Não há fogo amigo e, se um cair, o outro pode levantá-lo.',
           },
           {
             title: 'Tech-horror dos anos 90.',
             desc: '3D facetado de superfícies duras com materiais estilizados, atmosfera escura e uma luz que sai das próprias telas. Monitores CRT, fósforo verde e synthwave original.',
           },
+        ],
+      },
+      screenshots: {
+        window: 'CAPTURAS.BMP',
+        title: 'Capturas de tela',
+        items: [
+          { id: 'hub', caption: 'O refúgio do Keeper, antes de entrar' },
+          { id: 'firstPerson', caption: 'Primeira pessoa: a interface passa para o visor' },
+          { id: 'paint', caption: 'O programa de desenho, terceira onda' },
+          { id: 'pinball', caption: 'Limpando a mesa de pinball' },
         ],
       },
       dilemma: {
